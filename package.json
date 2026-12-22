@@ -1,0 +1,1 @@
+{"name":"portfolio-site","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"node scripts/serve.mjs","check":"node --check site/app.js && node --check site/type-study.js && node --check site/form-texture.js && node --check site/projects.js && node --check scripts/serve.mjs && node --check scripts/profile.mjs && node --check functions/index.js"}}

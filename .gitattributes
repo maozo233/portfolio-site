@@ -1,0 +1,7 @@
+# Count the website's hand-authored sources in GitHub's language breakdown.
+site/index.html linguist-language=HTML linguist-detectable -linguist-vendored -linguist-generated
+site/styles.css linguist-language=CSS linguist-detectable -linguist-vendored -linguist-generated
+site/app.js linguist-language=JavaScript linguist-detectable -linguist-vendored -linguist-generated
+site/projects.js linguist-language=JavaScript linguist-detectable -linguist-vendored -linguist-generated
+site/form-texture.js linguist-language=JavaScript linguist-detectable -linguist-vendored -linguist-generated
+site/type-study.js linguist-language=JavaScript linguist-detectable -linguist-vendored -linguist-generated
