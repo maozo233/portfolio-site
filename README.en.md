@@ -2,14 +2,14 @@
 
 # Editorial Archive
 
-A personal portfolio website built with editorial typography and a zero-build native frontend architecture
+A personal portfolio website exploring grid typography, tactile micro-interactions, and static web craft
 
 [简体中文](README.md) · **English** · [Live Site maozo.work](https://maozo.work) · [Visual & Interactive Mechanics](#visual--interactive-mechanics) · [Design & Engineering Trade-offs](#design--engineering-trade-offs) · [Local Preview](#local-preview--source-map)
 
 ![Deploy](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
-![Stack](https://img.shields.io/badge/Stack-Zero--Build%20HTML%20%2F%20CSS%20%2F%20ESM-181E2A?style=flat-square)
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20ESM-181E2A?style=flat-square)
 ![Media](https://img.shields.io/badge/Media%20%26%20Fonts-Cloudflare%20R2-2563EB?style=flat-square)
-![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-64748B?style=flat-square)
+![License](https://img.shields.io/badge/Code%20License-MIT-0F766E?style=flat-square)
 
 <br>
 
@@ -34,7 +34,7 @@ Designed around a **restrained editorial grid, CJK–Latin baseline alignment, a
 
 ## Design & Engineering Trade-offs
 
-- **Zero-Build Native Stack & Low-Power Render Budget**: Written directly in vanilla HTML, CSS, and ES Modules with no bundler or runtime framework dependencies. Background textures, `Axis Echo`, and looping detail videos are gated by `IntersectionObserver` visibility checks and dialog-open isolation, automatically pausing off-screen or background animation to keep idle GPU usage minimal.
+- **Native Static Stack & Low-Power Render Budget**: Written directly in vanilla HTML, CSS, and ES Modules with no frontend framework or runtime dependencies. Background textures, `Axis Echo`, and looping detail videos are gated by `IntersectionObserver` visibility checks and dialog-open isolation, automatically pausing off-screen or background animation to keep idle GPU usage minimal.
 - **Accessible Focus Loop & Motion Degradation**: Distinguishes pointer clicks from full keyboard navigation—pointer open/close never leaves stale focus outlines or expanded hover states, while keyboard open + `Esc` restores focus cleanly to the triggering card. All transitions and typographic motion respect `prefers-reduced-motion: reduce`.
 - **Source-Only Repository with Decoupled Media & Profile Injection**: High-resolution media, looping videos, and full `unicode-range` CJK font shards are hosted separately on Cloudflare R2, keeping the repository pure source plus lightweight showcase assets. Personal identifiers (name, email, and external links) are injected via an ignored local JSON file or Cloudflare Pages environment secrets rather than committed to source.
 
@@ -62,4 +62,4 @@ Open [http://localhost:4173](http://localhost:4173) to preview locally, and run 
 
 - **Profile Placeholders**: Create an ignored `.env.portfolio.json` in the repository root with `name`, `englishName`, `email`, and optional `resumeUrl` for local preview. Production injects the same JSON structure via the Cloudflare Pages Secret `PORTFOLIO_PROFILE` in [functions/index.js](functions/index.js).
 - **Deployment**: Published via Cloudflare Pages from `main` (build command `exit 0`, output directory `site/` in [wrangler.toml](wrangler.toml)). Maintenance conventions live in [AGENTS.md](AGENTS.md).
-- **Copyright**: All portfolio works and imagery remain the property of their respective owners. This repository does not grant a general open-source license (**All Rights Reserved**) and is provided for portfolio presentation and engineering reference only; self-hosted font licenses are included alongside the font files.
+- **License & Copyright**: The website source code (HTML, CSS, JavaScript, and tooling scripts) is licensed under the [MIT License](LICENSE). All portfolio works, project copy, and imagery remain **All Rights Reserved** by their respective owners and are excluded from the MIT license; self-hosted font licenses are included alongside the font files.

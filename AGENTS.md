@@ -5,7 +5,7 @@
 - 修改网页脚本后运行 `npm run check`。涉及排版或交互时，用 `npm run dev` 预览改动区域，分别核对桌面与手机布局，以及相关的悬停、键盘焦点或触屏展开状态。
 - 姓名、邮箱与简历链接（`resumeUrl`）统一使用现有的个人资料占位机制（`scripts/profile.mjs` + 本机已忽略的 `.env.portfolio.json` / 线上环境变量 `PORTFOLIO_PROFILE`）；页首字标保留移动端 `.wordmark-name` 滚动展开结构，桌面与网页标题采用 `<englishName> / Editorial Archive`，页脚采用 `© 2026 <englishName>`。本机简历 PDF 统一存放在已忽略的 `site/assets/docs/` 目录，提交前检查改动中是否混入个人资料、简历文件或本机参考素材。
 - 预览和发布设置见 [README](README.md)，视觉与交互细节见 [设计说明](docs/design-notes.md)。
-- GitHub 仓库介绍聚焦网站的版式、字体、组件与动效。文档和提交说明省略客户名称、案例名称、项目内容与分类清单。
+- GitHub 仓库介绍聚焦网站的版式、字体、组件与动效。文档和提交说明省略客户名称、案例名称、项目内容与分类清单。仓库现已公开，所有提交信息与追踪文档均须保持脱敏，严禁写入个人敏感信息或私有 Figma 链接。
 
 ## 接手与修改
 

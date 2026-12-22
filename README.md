@@ -2,14 +2,14 @@
 
 # Editorial Archive
 
-一个采用编辑式排版与零构建原生前端架构的个人作品集网站
+一个探索网格排印、微交互与原生静态前端工艺的个人作品集网站
 
 **简体中文** · [English](README.en.md) · [在线访问 maozo.work](https://maozo.work) · [视觉与交互机制](#视觉与交互机制) · [设计与工程取舍](#设计与工程取舍) · [本地运行](#本地运行与目录入口)
 
 ![Deploy](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
-![Stack](https://img.shields.io/badge/Stack-Zero--Build%20HTML%20%2F%20CSS%20%2F%20ESM-181E2A?style=flat-square)
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20ESM-181E2A?style=flat-square)
 ![Media](https://img.shields.io/badge/Media%20%26%20Fonts-Cloudflare%20R2-2563EB?style=flat-square)
-![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-64748B?style=flat-square)
+![License](https://img.shields.io/badge/Code%20License-MIT-0F766E?style=flat-square)
 
 <br>
 
@@ -34,7 +34,7 @@
 
 ## 设计与工程取舍
 
-- **零构建静态架构与低功耗渲染预算**：全站直接使用原生 HTML、CSS 与 ES Modules，无前端构建链与第三方运行时依赖。背景纹理、`Axis Echo` 与详情循环视频全部接入 `IntersectionObserver` 视口感知与弹窗隔离机制，离屏或打开详情时自动休眠与暂停，避免待机状态下的无谓重绘。
+- **原生静态架构与低功耗渲染预算**：全站直接使用原生 HTML、CSS 与 ES Modules，无前端框架与第三方运行时依赖。背景纹理、`Axis Echo` 与详情循环视频全部接入 `IntersectionObserver` 视口感知与弹窗隔离机制，离屏或打开详情时自动休眠与暂停，避免待机状态下的无谓重绘。
 - **无障碍焦点闭环与降级体验**：严格区分指针点击与全键盘导航——鼠标打开或关闭详情时不残留焦点框与悬停展开态，仅全键盘打开并按 `Esc` 关闭时将焦点精准归还触发入口；全站动效与字形交互完整响应 `prefers-reduced-motion: reduce`。
 - **纯源码仓库与媒体 / 资料分离**：高分辨率配图、循环视频与中文字体全量 `unicode-range` 分片独立托管于 Cloudflare R2，仓库仅保留纯前端源码与轻量展示资产；个人姓名、邮箱与外部链接通过本机忽略配置与线上环境变量按需注入，不写入源码。
 
@@ -62,4 +62,4 @@ npm run dev
 
 - **资料占位机制**：本地可在根目录创建已忽略的 `.env.portfolio.json` 配置 `name`、`englishName`、`email` 与可选的 `resumeUrl`；线上通过 Cloudflare Pages Production Secret `PORTFOLIO_PROFILE`（同结构 JSON）注入，由 [functions/index.js](functions/index.js) 在边缘响应时替换。
 - **部署方式**：Cloudflare Pages 从 `main` 分支发布，构建命令为 `exit 0`，输出目录由 [wrangler.toml](wrangler.toml) 指向 `site/`。维护约定见 [AGENTS.md](AGENTS.md)。
-- **版权声明**：作品及图像归相应权利人所有。仓库未提供通用开源许可（All Rights Reserved），仅用于展示与工程参考；自托管字体的许可随对应字体文件提供。
+- **开源许可与版权边界**：网站源码（HTML / CSS / JS 与辅助脚本）采用 [MIT License](LICENSE) 开源，欢迎学习与参考；所有作品案例、项目文案与图像资产均归相应权利人所有（All Rights Reserved），**不在 MIT 授权范围内**，不可用于商业用途或冒名展示；自托管字体的许可随对应字体文件提供。
