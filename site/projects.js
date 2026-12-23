@@ -668,7 +668,7 @@ export const archiveProjects = [
         title: 'holodori-AutoFish — hololive Dreams 轻量自动钓鱼助手', meta: '2026 · Windows / Qt Quick · 状态机交互 / 动效规范 · v0.1.0 原型',
         description: '基于 Qt Quick 构建的轻量级桌面自动化伴侣原型，围绕「待机 / 等待咬饵 / 控鱼 / 缺饵暂停」四态流程建立高识别度蓝白卡片视觉语言与呼吸感微动效。运行中自动弱化锁定设备与设置项，通过清晰的状态机反馈降低桌面挂机时的认知负担。',
         lead: {
-          type: 'video', loop: true, src: `${MEDIA_BASE}/video/app-holo-flow.mp4`, poster: `${MEDIA_BASE}/images/app-holo-flow-poster.jpg`, ratio: '16 / 10', width: 1440, height: 900,
+          type: 'video', loop: true, src: `${MEDIA_BASE}/video/app-holo-flow.mp4?v=20261223h`, poster: `${MEDIA_BASE}/images/app-holo-flow-poster.jpg`, ratio: '16 / 10', width: 1440, height: 900,
           alt: 'holodori-AutoFish 主界面完整四态交互周期循环演示',
           caption: 'holodori-AutoFish — 主界面待机、等待咬饵、控鱼与缺饵暂停四态完整交互周期动态演示'
         },

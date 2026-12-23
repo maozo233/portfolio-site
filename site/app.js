@@ -1,4 +1,4 @@
-import { projects, archiveProjects, previousProjects } from './projects.js?v=20261222g';
+import { projects, archiveProjects, previousProjects } from './projects.js?v=20261223i';
 
 // Disable context menu and media drag globally.
 document.addEventListener('contextmenu', event => event.preventDefault());
