@@ -4,7 +4,7 @@ const sanlitun = {
   id: 'taikoo', number: '01', tags: ['interactive', 'interface'], year: '2023',
   title: '三里屯太古里 · 潮不停流', detailTitle: '三里屯太古里「潮不停流」小程序升级', subtitle: '数字体验重构',
   image: `${MEDIA_BASE}/images/featured-taikoo.jpg`, alt: '太古里超现实数字空间中的建筑与金属材质',
-  previewRole: '实时三维体验、界面系统与技术美术',
+  previewRole: '视觉主导 / 100+ 服务界面 / 实时三维体验',
   description: '围绕「先锋空间感」与「高频商业效率」的平衡，将三里屯地标重构为可持续换肤的实时三维资产，并以统一视觉系统贯通微信小程序、100+ 服务界面与线下裸眼 3D 巨幕。',
   role: '视觉主导 / 移动端界面系统 / 技术美术 TA',
   scope: '实时数字空间 / 小程序服务界面 / 线下裸眼 3D 巨幕',
@@ -58,7 +58,7 @@ const sanlitun = {
 };
 
 const vision = {
-  id: 'vision', number: '06', tags: ['motion'], year: '2022',
+  id: 'vision', number: '04', tags: ['motion'], year: '2022',
   title: '青年视觉 VISION - issue 186-187', subtitle: '动态数字封面与生成式三维影像',
   image: `${MEDIA_BASE}/images/featured-vision.jpg`, alt: '青年视觉动态数字封面',
   previewRole: '美术总监与动态艺术视觉',
@@ -121,7 +121,7 @@ const vision = {
 };
 
 const flora = {
-  id: 'skps-xian', number: '03', tags: ['motion', 'interactive'], year: '2024',
+  id: 'skps-xian', number: '05', tags: ['motion', 'interactive'], year: '2024',
   title: 'SKP-S 西安 万花灵境 - AI 生成视觉交互实验', subtitle: '生成式影像与商业空间交互装置',
   image: `${MEDIA_BASE}/images/featured-flora.jpg`, alt: '万花灵境多屏影像装置',
   previewRole: 'AI 生成管线与实时交互开发',
@@ -172,7 +172,7 @@ const flora = {
 };
 
 const harbor = {
-  id: 'harbor', number: '04', tags: ['interface', 'motion'], year: '2024',
+  id: 'harbor', number: '06', tags: ['interface', 'motion'], year: '2024',
   title: '独立游戏《港口》：游戏视觉', subtitle: '游戏视觉与界面系统',
   image: `${MEDIA_BASE}/images/featured-harbor.jpg`, alt: '独立游戏《港口》ASCII 故障主视觉与像素标识',
   previewRole: '实时动态视觉与游戏 UI 系统',
@@ -246,10 +246,10 @@ const skp = {
 };
 
 const linkcard = {
-  id: 'linkcard', number: '02', tags: ['interface'], year: '2023–2024',
+  id: 'linkcard', number: '03', tags: ['interface'], year: '2023–2024',
   title: '联卡 · AI 数字名片', subtitle: '产品界面 / 模块化视觉系统',
   image: `${MEDIA_BASE}/images/archive-linkcard.jpg`, imagePosition: 'left center', alt: '联卡的模块化数字名片、AI 对话与 PC 端配置台界面',
-  previewRole: '移动端 H5 名片与 PC 端配置台界面、前端交互流程梳理与组件规范',
+  previewRole: 'H5 与 PC 配置台界面主导 / 交互流程与组件体系',
   description: '将品牌信息、社媒入口与 AI 对话整合进免下载模块化数字名片，以专属短链替代传统官网与纸质名片的碎片化分发，涵盖移动端 H5 与桌面端实时配置台。',
   role: '产品界面主导 / 交互流程梳理 / 组件规范与微动效',
   scope: '移动端 H5 名片与 AI 对话 / PC 端配置台 / 主题卡柜与组件体系',
@@ -343,7 +343,7 @@ const daqin = {
 };
 
 const ifs = {
-  id: 'ifs', number: '05', tags: ['interface'], year: '2022',
+  id: 'ifs', number: '01', tags: ['interface'], year: '2022',
   title: '长沙 IFS 国金中心 - 小程序视觉升级', subtitle: '潮流零售全场景交互系统',
   image: `${MEDIA_BASE}/images/featured-ifs.jpg`, alt: '长沙 IFS 国金中心小程序电光紫编辑感界面与公共艺术专题',
   previewRole: '小程序设计系统与 60fps 交互原型',
@@ -390,10 +390,10 @@ const ifs = {
 };
 
 const enex = {
-  id: 'efeo', number: '02', tags: ['product', 'interface'], year: '2026',
-  title: 'ENEX - 《明日方舟：终末地》基质整理规划工具', subtitle: '独立桌面产品与交互系统',
+  id: 'enex', number: '02', tags: ['product', 'interface'], year: '2026',
+  title: 'ENEX — 桌面端筛选与规划工具', subtitle: '《明日方舟：终末地》武器基质系统原型',
   image: `${MEDIA_BASE}/images/featured-enex.jpg`, alt: 'ENEX 桌面端武器基质整理主界面与酸黄工业视觉系统',
-  previewRole: '独立产品架构、UI 系统与 AI 辅助工程（可运行原型）',
+  previewRole: '独立产品架构 / 设计系统 / AI 辅助工程原型',
   description: '面向《明日方舟：终末地》打造的武器基质筛选、整理与刷取规划桌面工具，将金色基质识别、策略实时预览、可控非金色回收与能量淤积点推荐整合进双窗协作体系。',
   role: '独立产品架构 / 界面与设计系统 / AI 辅助工程',
   scope: '桌面主窗与悬浮小窗 UI / 策略规则系统 / Windows 客户端',
@@ -446,14 +446,14 @@ const enex = {
 export const projects = [
   sanlitun,
   enex,
+  linkcard,
+  vision,
   flora,
-  harbor,
-  ifs,
-  vision
+  harbor
 ];
 
 const agypulse = {
-  id: 'agypulse', number: '01', tags: ['product', 'interface'], year: '2026',
+  id: 'agypulse', number: '02', tags: ['product', 'interface'], year: '2026',
   title: 'Agy Pulse — Agy Powertools 桌面 Widget', subtitle: '独立开源桌面产品与设计工程',
   image: `${MEDIA_BASE}/images/archive-agypulse.jpg?v=20261222f`, imagePosition: 'left center', alt: 'Agy Pulse 透明悬浮桌面看板与局域网实时监控界面',
   previewRole: 'WebView2 透明悬浮窗、3D 状态球与零依赖局域网扫码伴侣（MIT 开源 v1.0.7）',
@@ -501,8 +501,8 @@ const agypulse = {
 };
 
 export const archiveProjects = [
-  { ...agypulse, number: '01' },
-  { ...linkcard, number: '02' },
+  { ...ifs, number: '01' },
+  { ...agypulse, number: '02' },
   { ...daqin, number: '03' },
   {
     id: 'graphic-selection', number: '04', title: '平面与视觉 - 存档', tags: ['visual'],
