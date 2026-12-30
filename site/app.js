@@ -1,4 +1,4 @@
-import { projects, archiveProjects, previousProjects } from './projects.js?v=20261223i';
+import { projects, archiveProjects, previousProjects } from './projects.js?v=20261230a';
 
 // Disable context menu and media drag globally.
 document.addEventListener('contextmenu', event => event.preventDefault());
@@ -403,7 +403,7 @@ function projectFacts(project) {
   row('职责', project.role);
   row('设计内容', project.scope);
   row('项目时间', project.timeline || project.year);
-  row('工具与工作流', project.workflow);
+  row('技术与工具', project.workflow);
   if (/^https?:\/\//i.test(project.liveUrl?.trim())) {
     const link = element('a', 'detail-live', '访问项目');
     link.href = project.liveUrl.trim();
