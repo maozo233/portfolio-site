@@ -1,4 +1,4 @@
-import { projects, archiveProjects, previousProjects } from './projects.js?v=20261230e';
+import { projects, archiveProjects, previousProjects } from './projects.js?v=20261231d';
 
 // Disable context menu and media drag globally.
 document.addEventListener('contextmenu', event => event.preventDefault());
@@ -491,15 +491,32 @@ function detailMedia(media) {
       shell.append(videoEl, overlay);
       content = shell;
       if (media.playlist?.length) {
-        const playlistNav = element('div', 'detail-video-playlist');
+        const playlistNav = element('div', 'detail-video-playlist collection-index-rail');
         playlistNav.setAttribute('role', 'group');
         playlistNav.setAttribute('aria-label', '切换篇章视频');
         const buttons = media.playlist.map((track, idx) => {
-          const btn = element('button', 'detail-playlist-item', track.label);
+          const btn = element('button', 'collection-pill detail-playlist-item');
           btn.type = 'button';
           btn.setAttribute('aria-pressed', String(idx === 0));
+          const icon = element('span', 'collection-pill-icon');
+          icon.setAttribute('aria-hidden', 'true');
+          icon.innerHTML = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.25 3.1L10.75 7L4.25 10.9V3.1Z"/></svg>';
+          const match = track.label.match(/^(\d+)\s+(.+)$/);
+          if (match) {
+            btn.append(
+              icon,
+              element('span', 'collection-pill-num mono', match[1]),
+              element('span', 'collection-pill-title', match[2])
+            );
+          } else {
+            btn.append(icon, element('span', 'collection-pill-title', track.label));
+          }
           btn.addEventListener('click', () => {
             buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === idx)));
+            if (playlistNav.scrollWidth > playlistNav.clientWidth + 2) {
+              const targetLeft = Math.max(0, btn.offsetLeft - (playlistNav.clientWidth - btn.offsetWidth) / 2);
+              playlistNav.scrollTo({ left: targetLeft, behavior: 'smooth' });
+            }
             const changed = videoEl.getAttribute('src') !== track.src;
             if (changed) {
               if (track.poster) videoEl.poster = track.poster;
@@ -521,6 +538,7 @@ function detailMedia(media) {
           return btn;
         });
         playlistNav.append(...buttons);
+        enableDragScroll(playlistNav, false);
         figure.append(content, playlistNav);
         if (media.caption) figure.append(element('figcaption', '', media.caption));
         return figure;
