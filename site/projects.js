@@ -631,13 +631,13 @@ export const archiveProjects = [
     id: 'app-selection', number: '06', title: '独立桌面应用 - 存档', tags: ['product', 'interface'],
     collectionLayout: 'flow',
     detailTitle: '独立桌面应用 - 存档 · 2 项', scope: '独立桌面应用规范 · UI 系统 · AI 辅助工程',
-    description: '两款 Windows 桌面工具，分别探索自动化任务遇到异常时如何交还控制权，以及小窗如何显示持续变化的运行状态。',
+    description: '两款独立设计的 Windows 桌面工具。一款将识别不确定性与失败态做成正式交互、把预算与优先级前置到操作现场；另一款则聚焦紧凑小窗内的状态卡反馈与全局等比缩放体系。',
     previewRole: 'AutoTaTa 与 holodori-AutoFish 产品规范、组件系统与 AI 辅助工程', countUnit: '项',
     image: `${MEDIA_BASE}/images/archive-app.jpg?v=20261230a`,
     works: [
       {
         title: 'AutoTaTa · 塔塔冒险队桌面工具', meta: '2026 · 产品设计 · 界面与组件系统 · 交互规范',
-        description: '以圆润克制的浅色卡片体系整合多项日常任务。寻宝模块通过 5×5 棋盘色阶直观呈现概率变化，并以醒目的暂停与异常提示明确自动执行与人工接管的界面边界。',
+        description: '面向《塔塔冒险队》的单窗桌面工具，以圆润浅色卡片整合一键上阵、自动钓鱼、寻宝辅助与漂流大赛四个模块，将用竿预算与横向拖拽奖励排序前置到操作现场。设计上把不确定与失败态做成正式交互：上阵未知格支持就地修正，寻宝 5×5 棋盘可手动标空实时重算概率，并诚实标注估算边界与停机接管状态。',
         lead: {
           type: 'image', src: `${MEDIA_BASE}/images/app-autotata-overview.jpg`, ratio: '16 / 10', width: 1920, height: 1200,
           alt: 'AutoTaTa 主页、一键上阵、寻宝辅助、自动钓鱼与漂流大赛全模块界面错落总览',
@@ -661,7 +661,7 @@ export const archiveProjects = [
       },
       {
         title: 'holodori-AutoFish · 钓鱼助手原型', meta: '2026 · 状态机交互 · 微动效规范 · 桌面端原型',
-        description: '以蓝白卡片和细微动效区分待机、等待咬饵、控鱼和缺饵暂停四种状态。\n运行时淡化并锁定暂时无法调整的设置。',
+        description: '面向《hololive Dreams》的轻量桌面钓鱼助手。固定尺寸状态卡以浮漂、目标条、微动效与粉色缺饵警示区分四个阶段，切换时起停按钮始终留在原位、不可调设置同步淡化锁定；主窗专注状态与控制，游戏画面剥离至独立观察窗，全界面按统一逻辑画布等比缩放。',
         lead: {
           type: 'video', loop: true, src: `${MEDIA_BASE}/video/app-holo-flow.mp4?v=20261223h`, poster: `${MEDIA_BASE}/images/app-holo-flow-poster.jpg`, ratio: '16 / 10', width: 1440, height: 900,
           alt: 'holodori-AutoFish 主界面完整四态交互周期循环演示',
@@ -750,17 +750,17 @@ export const archiveProjects = [
     id: 'live-selection', number: '08', title: '现场视觉 - 存档', tags: ['motion'],
     collectionLayout: 'flow',
     detailTitle: '现场视觉 - 存档 · 5 组', scope: '舞台动态视觉 · 实时生成影像 · 超宽主屏母版',
-    description: '从户外三联竖屏到秀场环幕，五场演出分别以舞台尺度、演员动线与现场光线确定影像的构图和节奏。',
+    description: '从户外工业建筑、纯白 T 台到古镇廊柱与环幕剧场，五组现场视觉围绕舞台空间尺度、演艺动线与灯光层次展开，通过实时生成影像与三维空间渲染构建沉浸式舞台语境。',
     previewRole: '751 开幕大秀、北服联合展演与濮院时装周舞台动态视觉', countUnit: '组',
     image: `${MEDIA_BASE}/images/archive-live.jpg?v=20261230a`,
     works: [
       {
         title: '751 国际设计节开幕大秀', meta: '2021 · 751 设计之夜 · 舞台动态视觉 · TouchDesigner',
-        description: '在户外工业空间的三联竖屏上，为六组设计师品牌分别设计高饱和度的生成影像，配合乐队演奏和现代舞表演。',
+        description: '借户外工业遗存的体量感，在三联主屏上为六组独立品牌构建各具辨识度的高饱和生成视觉；通过 TouchDesigner 实时演算图形节奏，与现场乐队及现代舞形成视听呼应。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-751-reel.mp4`, poster: `${MEDIA_BASE}/images/live-751-poster.jpg`, duration: '01:15', caption: '户外工业空间三联竖屏与设计之夜现场实拍' },
         extraMedia: [
           {
-            cols: 1, ratio: '24 / 7', caption: '3072×896 超宽主屏视觉母版，六组品牌篇章实时循环',
+            cols: 1, ratio: '24 / 7', caption: '超宽主屏视觉母版，六组品牌篇章实时循环',
             items: [
               { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-751-td-wide.mp4`, poster: `${MEDIA_BASE}/images/live-751-td-wide.jpg`, width: 1200, height: 350, alt: '751 国际设计节 3072×896 超宽 TouchDesigner 主屏原始视觉母版循环' }
             ]
@@ -776,11 +776,11 @@ export const archiveProjects = [
       },
       {
         title: '北服联合展演 · See You In Another Galaxy', meta: '2021 · 北京服装学院 · 秀场实时视觉 · TouchDesigner',
-        description: '六幕宽幅影像将现场机位画面与高对比光束矩阵结合，跟随乐队演出和模特走秀切换节奏。',
+        description: '围绕「平行宇宙」概念，为六组品牌设计宽幅走秀互动视觉。借 TouchDesigner 将现场实时机位画面与高对比光束矩阵合成至大屏，让屏幕内的模特影像与真实 T 台上的走秀形成虚实呼应，并随乐队律动同步演进。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-bift-reel.mp4`, poster: `${MEDIA_BASE}/images/live-bift-poster.jpg`, duration: '02:13', caption: '秀场灯光矩阵、实时大屏与乐队联合展演实拍' },
         extraMedia: [
           {
-            cols: 1, ratio: '2 / 1', caption: '2096×1048 宽幅主屏视觉母版，六幕篇章实时循环',
+            cols: 1, ratio: '2 / 1', caption: '宽幅主屏视觉母版，六组品牌篇章实时循环',
             items: [
               { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-seeyou-td-wide.mp4`, poster: `${MEDIA_BASE}/images/live-seeyou-td-wide.jpg`, width: 1200, height: 600, alt: 'See You In Another Galaxy 2096×1048 宽幅 TouchDesigner 主屏原始视觉母版循环' }
             ]
@@ -796,11 +796,11 @@ export const archiveProjects = [
       },
       {
         title: '北服联合展演 · YDY', meta: '2021 · 北京服装学院 · 秀场动态视觉 · TouchDesigner',
-        description: '以超宽 LED 屏为各品牌建立共用画幅，分别设计动态背景。屏幕中的色彩与运动衬出纯白 T 台上的人物轮廓。',
+        description: '以超宽 LED 幕墙为六组品牌建立统一的视觉画幅，通过流动的色彩场与高反差动态图形重构背景层次，在纯白 T 台上精准衬托出模特的服装廓形与行进节奏。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-ydy-reel.mp4`, poster: `${MEDIA_BASE}/images/live-ydy-poster.jpg`, duration: '01:15', caption: '超宽幅主屏视觉与纯白 T 台现场实拍' },
         extraMedia: [
           {
-            cols: 1, ratio: '36 / 10', caption: '3072×854 超宽主屏视觉母版，六组品牌篇章实时循环',
+            cols: 1, ratio: '36 / 10', caption: '超宽主屏视觉母版，六组品牌篇章实时循环',
             items: [
               { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-ydy-td-wide.mp4`, poster: `${MEDIA_BASE}/images/live-ydy-td-wide.jpg`, width: 1260, height: 350, alt: '北服 YDY 3072×854 超宽 TouchDesigner 主屏原始视觉母版循环' }
             ]
@@ -816,7 +816,7 @@ export const archiveProjects = [
       },
       {
         title: '濮院时装周 2024 ·《新生》开幕秀', meta: '濮院时尚古镇 · 开幕秀舞台视觉 · Unreal Engine 5 · TouchDesigner',
-        description: '以古镇木构廊柱和夜间水域为背景，多块竖屏上的数字人影与实时生成图形交替出现。',
+        description: '呼应古镇木构廊柱与夜间水域的实景纵深，结合 Unreal Engine 5 空间渲染与 TouchDesigner 实时图形，让错落排布的多块竖屏在数字人影与抽象光影间交替呼吸，营造虚实交融的开幕场域。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan-poster.jpg`, duration: '01:55', caption: '古镇木构廊柱与夜间水域虚实双相开幕秀实拍' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '古建廊柱多竖屏动态片段，与开幕秀舞台现场',
@@ -828,7 +828,7 @@ export const archiveProjects = [
       },
       {
         title: '濮院时装周 2025 · 秀场视觉', meta: '濮院时尚古镇 · 剧场与环幕视觉 · Unreal Engine 5 · TouchDesigner',
-        description: '为爵士身体音乐剧场和户外环幕大秀分别设计超宽幅影像，根据现场灯光与不同观看角度调整画面层次。',
+        description: '涵盖音乐剧场舞台与户外环幕大秀的现场视觉。基于 Unreal Engine 5 搭建空间影像层次，并以 TouchDesigner 实时音频分析与多屏分控呼应乐队演奏与舞者动线，适配多角度观演视野。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan2025-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan2025-poster.jpg`, duration: '01:37', caption: 'Mr.Miss × 密扇 × 北京现代舞团爵士身体音乐剧场实拍' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时音频分析与多屏分控录屏，与户外冷蓝环幕全景',
