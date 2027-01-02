@@ -1,4 +1,4 @@
-import { projects, archiveProjects, previousProjects } from './projects.js?v=20270102a';
+import { projects, archiveProjects, previousProjects } from './projects.js?v=20270102d';
 
 // Disable context menu and media drag globally.
 document.addEventListener('contextmenu', event => event.preventDefault());
@@ -893,10 +893,8 @@ function projectDetail(project) {
   }
   fragment.append(title);
   if (project.works?.length) {
-    const overview = element('div', 'detail-overview');
+    const overview = element('div', 'detail-overview is-collection-overview');
     overview.append(element('p', 'detail-intro', project.description || project.previewRole));
-    const facts = projectFacts(project);
-    if (facts.childElementCount) overview.append(facts);
     fragment.append(overview);
     if (project.collectionLayout === 'flow') renderCollectionFlow(fragment, project);
     else if (project.collectionLayout === 'theater') renderCollectionTheater(fragment, project);

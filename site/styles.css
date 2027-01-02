@@ -1037,6 +1037,8 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
 }
 .detail-overview { margin-bottom: 32px; }
 .detail-overview > .detail-intro { padding: 8px 0; }
+.detail-overview.is-collection-overview { display: block; }
+.detail-overview.is-collection-overview > .detail-intro { max-width: 680px; padding: 0; }
 .detail-facts { margin: 0; padding-right: 40px; }
 .detail-facts > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-fact-label-to-value); align-items: baseline; padding: 8px 0; box-shadow: inset 0 -1px var(--color-border); }
 .detail-facts dt, .detail-media figcaption, .detail-group-caption { color: var(--color-muted); font: var(--type-zh-label); }

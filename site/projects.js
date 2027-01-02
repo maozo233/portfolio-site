@@ -312,7 +312,7 @@ const daqin = {
     media: [{
       type: 'video', loop: true, src: `${MEDIA_BASE}/video/daqin-logo-loop.mp4`,
       poster: `${MEDIA_BASE}/images/daqin-logo-poster.jpg`, width: 1280, height: 720,
-      caption: '等轴测榫卯动态标识循环演示：从单柱体依次生长并展开「大、秦、小、墨」立体字形'
+      caption: '从一根柱体到四个篆字'
     }]
   }, {
     layout: 'wide',
@@ -325,7 +325,7 @@ const daqin = {
   }, {
     layout: 'wide',
     title: '小尺寸标识与纸面暗纹',
-    body: '缩小显示时，标识采用竖排线框版本。印刷应用中，立体字形沿斜向重复形成暗纹，六边形印章则保留做旧质感。',
+    body: '缩小显示时，标识采用竖排线框版本。\n印刷应用中，立体字形沿斜向重复形成暗纹，六边形印章则保留做旧质感。',
     media: [{
       type: 'image', src: `${MEDIA_BASE}/images/daqin-applications.jpg`, width: 1972, height: 620,
       caption: '秦红与炭黑底小尺寸标识及暗纹应用，以及做旧印章与竖排六边形海报版式'
@@ -333,7 +333,7 @@ const daqin = {
   }, {
     layout: 'stage-pair',
     title: '「小墨」与《硬核骨汤》',
-    body: '精修秦俑角色「小墨」的矢量线稿，按品牌色板统一配色。《硬核骨汤》的动态海报保留复古网点，用蒸汽上升和角色的细微动作带动画面。',
+    body: '以矢量线稿重绘手绘秦俑「小墨」，并按品牌色板统一设色。《硬核骨汤》动态海报保留复古网点肌理，通过蒸汽升腾与角色的细微动态激活画面。',
     caption: '秦俑角色线稿、定稿配色与《硬核骨汤》动态海报',
     media: [
       { type: 'image', src: `${MEDIA_BASE}/images/daqin-character.jpg`, width: 720, height: 1154, alt: '小墨秦俑 IP 角色矢量定稿与色彩规范' },
@@ -513,8 +513,8 @@ export const archiveProjects = [
     previewRole: '汽水儿播客专题视觉、白日梦行 VI 与 Lazyholder 角色插画', countUnit: '项',
     works: [
       {
-        title: '汽水儿播客 · 专题横幅', meta: '播客专题横幅 · 实验字体排版 · 7 组', plateLayout: 'rail', plateRailCols: 2.5, plateRailColsMobile: 1.45, ratio: '1 / 1',
-        description: '为首页推荐位设计的 7 组、共 14 幅横幅。根据每档节目的语气，调整汉字结构、纹理密度和标题节奏。',
+        title: '汽水儿播客 · 专题横幅', meta: '播客专题横幅 · 实验字体排版', plateLayout: 'rail', plateRailCols: 2.5, plateRailColsMobile: 1.45, ratio: '1 / 1',
+        description: '一年多来持续创作的每日首页推荐横幅精选。依据每档节目的主题与语境，在贴合内容与抽象图形之间探索纯视觉表达。',
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-banner-01.jpg`, caption: '01 ·《下个路口》与《溺在时间海》' },
           { src: `${MEDIA_BASE}/images/graphic-banner-02.jpg`, caption: '02 ·《内娱底线塌陷考》与《左小祖咒》' },
@@ -526,31 +526,26 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '罗素《前往幸福之路》', meta: '汽水儿播客专题 · 横幅与系列封面 · 16 幅', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
-        description: '一条黑色弧线穿过高饱和橙色画面，在专题横幅、原文篇与解读篇封面中不断改变位置和尺度。',
+        title: '罗素《前往幸福之路》', meta: '汽水儿播客专题 · 横幅与系列封面', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
+        description: '尝试以单一黑色线条的粗细、走势与形态变化，回应原著各章的文字主题与情绪起伏。',
         lead: { type: 'image', src: `${MEDIA_BASE}/images/graphic-russell-banner.jpg`, width: 1920, height: 840, ratio: '16 / 7', caption: '横版专题图 · 蓝天橙弧宽幅视觉' },
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-russell-01.jpg`, caption: '01 · 专辑主视觉' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-02.jpg`, caption: '02 · 第一章 原文' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-03.jpg`, caption: '03 · 专题解读' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-04.jpg`, caption: '04 · 第二三章 原文' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-05.jpg`, caption: '05 · 第二章 解读' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-06.jpg`, caption: '06 · 第四五章 原文' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-07.jpg`, caption: '07 · 第四五章 解读' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-08.jpg`, caption: '08 · 专题原文延展' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-09.jpg`, caption: '09 · 专题解读延展' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-10.jpg`, caption: '10 · 第十章 原文' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-11.jpg`, caption: '11 · 第十章 解读' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-12.jpg`, caption: '12 · 第十一二章 原文' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-13.jpg`, caption: '13 · 第十一二章 解读' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-14.jpg`, caption: '14 · 第十三四章 原文' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-15.jpg`, caption: '15 · 第十三四章 解读' },
-          { src: `${MEDIA_BASE}/images/graphic-russell-16.jpg`, caption: '16 · 完结篇封面' }
+          { src: `${MEDIA_BASE}/images/graphic-russell-02.jpg`, caption: '02 · 第一章 什么使人不幸福' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-04.jpg`, caption: '03 · 第二三章 拜伦式的不幸福与竞争' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-06.jpg`, caption: '04 · 第四五章 无聊、兴奋与疲劳' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-ch67.jpg`, caption: '05 · 第六七章 嫉妒与罪恶感' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-08.jpg`, caption: '06 · 第八九章 受害妄想与舆论恐惧' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-10.jpg`, caption: '07 · 第十章 还能有幸福感吗' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-12.jpg`, caption: '08 · 第十一二章 兴致与情爱' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-14.jpg`, caption: '09 · 第十三四章 家庭与工作' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-ch1517.jpg`, caption: '10 · 第十五至十七章 闲情逸致与幸福的人' },
+          { src: `${MEDIA_BASE}/images/graphic-russell-16.jpg`, caption: '11 · 完结篇封面' }
         ]
       },
       {
-        title: '《金瓶梅 · 没有神明的地方》', meta: '文艺负薪 × Cheer Studio · 播客专题视觉 · 32 幅', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
-        description: '以暖色宣纸为底，手写书名、枯枝红梅和深色剪影贯穿专辑主视觉与第一季 31 期节目封面。',
+        title: '《金瓶梅 · 没有神明的地方》', meta: '文艺负薪 × Cheer Studio · 播客专题视觉', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
+        description: '以暖色宣纸为底，借潦草夸张的木刻与上古壁画形态，映照原著笔下世情的荒诞。\n手写书名、枯枝红梅与深色剪影贯穿专辑主视觉及第一季全部单集封面。',
         lead: { type: 'image', src: `${MEDIA_BASE}/images/graphic-jpm-banner.jpg`, width: 1920, height: 840, ratio: '16 / 7', caption: '横版专题图 · 枯枝红梅与手写书名' },
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-jpm-00.jpg`, caption: '专辑主视觉' },
@@ -562,7 +557,7 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '白日梦行 daydreamwalk', meta: '品牌标识 · VI 延展 · 2 幅', cols: 2, ratio: '3 / 2',
+        title: '白日梦行 daydreamwalk', meta: '品牌标识 · VI 延展', cols: 2, ratio: '3 / 2',
         description: '从落日与水面浮波中提炼标识，搭配定制宋体字形。为标识制定黑白反色规范，并将它应用于双面名片和手账腰封。',
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-ddw-identity.jpg`, label: '标志制图规范与黑白反色', caption: '标志标准制图网格、黑白反色与单色图形规范' },
@@ -570,8 +565,8 @@ export const archiveProjects = [
         ]
       },
       {
-        title: 'Lazyholder 角色插画', meta: '角色设定 · 造型变体 · 9 幅', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
-        description: '为 Tanuki、Fox 和 Cat 设计九幅头像。以明快的平涂色块统一画面，借服饰和道具变化区分角色。',
+        title: 'Lazyholder 角色插画', meta: '角色设定 · 造型变体', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
+        description: '为 Tanuki、Fox 与 Cat 绘制的系列 NFT 角色设定稿。以明快的平涂色块统一风格基调，借服饰与道具变化区分角色。',
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-lh-07.jpg`, caption: '01 · Tanuki 狸猫' },
           { src: `${MEDIA_BASE}/images/graphic-lh-05.jpg`, caption: '02 · Fox 耳机狐' },
