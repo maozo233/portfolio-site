@@ -412,7 +412,7 @@ const enex = {
   }, {
     layout: 'grid-4x3',
     title: '从目标武器反查刷取地点',
-    body: '玩家可以在武器档案中检索词条，对照扫描结果查看缺口。「刷取建议」据此排列可前往的能量淤积点。不同账号分别保存库存快照和扫描进度。',
+    body: '武器档案以高亮标签对照扫描库存与目标词条缺口，将抽象的刷取规划转化为清晰的优先级列表与路径提示，并支持多账号视图快速切换。',
     caption: '桌面主窗四大核心模块：01 扫描整理、02 武器与基质、03 刷取建议、04 偏好设置',
     media: [
       { type: 'image', src: `${MEDIA_BASE}/images/enex-ops.jpg`, width: 2440, height: 1830, alt: '01 扫描整理主界面与统计比例条' },
@@ -423,7 +423,7 @@ const enex = {
   }, {
     layout: 'wide',
     title: '游戏画面里的悬浮窗',
-    body: '扫描期间，游戏右下角的小窗显示启动倒计时、运行进度和暂停状态。遇到识别异常时，玩家可以查看提示，用快捷键暂停或继续。图像识别、规则判断与记录存储均在本地完成。',
+    body: '扫描期间以极简高对比悬浮窗贴附屏幕右下角，用酸黄与炭黑区分倒计时、运行进度与识别异常提示，在不干扰主画面的前提下保持状态可读。',
     media: [{
       type: 'image', src: `${MEDIA_BASE}/images/enex-hud-states.jpg`, width: 1972, height: 980,
       caption: '悬浮窗的运行、暂停与启动倒计时状态，以及本地识别、规则判断与界面显示的关系'
@@ -484,7 +484,7 @@ const agypulse = {
   }, {
     layout: 'wide',
     title: '离开桌面后查看进度',
-    body: '本地服务只读取任务状态，不写入原软件数据。同一局域网内的手机、平板和桌面浏览器均可查看进度，任务结束后可通过已配置的渠道接收通知。',
+    body: '将桌面端的状态球与任务进度卡片响应式延展至手机与平板浏览器，在不同屏幕尺寸下保持一致的信息密度与只读状态层级，支持跨设备随时回看进度与接收完成提醒。',
     media: [{
       type: 'image', src: `${MEDIA_BASE}/images/agypulse-lan.jpg`, width: 1972, height: 1080,
       caption: '桌面与平板的横屏看板，以及手机扫码后的竖屏视图'
@@ -591,7 +591,7 @@ export const archiveProjects = [
     works: [
       {
         title: '东安市场 · Luxemporium 球鞋抽签', meta: '2022 · 潮流零售 · 限量抽签小程序界面提案',
-        description: '限量球鞋发售小程序提案。黑白字形与细线划分商品、尺码和抽签信息，展示从选码登记到中签核销、门店验证的流程。',
+        description: '限量球鞋发售小程序提案。以黑白高对比字形与细线建立商品、尺码及抽签的信息层级，并以醒目的大字号状态页串联登记、中签核销与门店验证体验。',
         lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-dongan-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '限量发售页、尺码抽屉、# Signed Up 登记成功与 # Got Em 核销码' },
         extraMedia: {
           cols: 2, ratio: '4 / 3', caption: '限时支付确认订单与个人中心订单流，以及消息通知筛选与门店线下核销平台',
@@ -603,7 +603,7 @@ export const archiveProjects = [
       },
       {
         title: '水木百问 AI 伴学机', meta: '2024–2025 · 智能硬件 · 伴学移动端小程序 UI',
-        description: '为家长与学伴设计配套小程序。学习内容按学龄和教材分类，课程播放与每日打卡衔接，方便回到日常学习任务。',
+        description: '为家长与学伴设计的配套小程序。采用明快温和的卡片层级组织学龄与同步教材内容，以清晰的课表排布、进度反馈与空态引导降低日常学习的界面负担。',
         lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-banxueji-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '首页内容聚合、同步教材分类、课程详情与每日学习计划界面' },
         extraMedia: {
           cols: 2, ratio: '4 / 3', caption: '热门搜索与课表排序管理，以及学习计划空态引导与已添加计划态对照',
@@ -637,7 +637,7 @@ export const archiveProjects = [
     works: [
       {
         title: 'AutoTaTa · 塔塔冒险队桌面工具', meta: '2026 · Windows · PySide6 · 产品规范 · 组件系统 · AI 辅助工程',
-        description: '集中管理上阵、钓鱼、寻宝与漂流大赛。寻宝界面标明概率估算的适用范围，遇到未知格或异常状态时暂停运行，交由用户处理。',
+        description: '以圆润克制的浅色卡片体系整合多项日常任务。寻宝模块通过 5×5 棋盘色阶直观呈现概率变化，并以醒目的暂停与异常提示明确自动执行与人工接管的界面边界。',
         lead: {
           type: 'image', src: `${MEDIA_BASE}/images/app-autotata-overview.jpg`, ratio: '16 / 10', width: 1920, height: 1200,
           alt: 'AutoTaTa 主页、一键上阵、寻宝辅助、自动钓鱼与漂流大赛全模块界面错落总览',
@@ -686,7 +686,7 @@ export const archiveProjects = [
     works: [
       {
         title: 'Chaos On Mars', meta: '2020 · SKP-S 秋冬 · Maya · Babylon.js · WebGL · GLSL',
-        description: '将 SKP-S 的线下装置、陶身体剧场的三维扫描和现代舞动作捕捉结合，形成五幕动态雕塑。观众在手机上切换场景，打开浮层查看对应单品。',
+        description: '将 SKP-S 线下装置、陶身体剧场三维扫描与现代舞动捕结合为五幕动态雕塑，并以轻量杂志化浮层叠加于实时空间之上，兼顾沉浸感与单品信息浏览。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-chaos-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-chaos-poster.jpg`, duration: '01:09', caption: '五幕流行趋势雕塑空间、陶身体剧场动捕与移动端杂志化 Lookbook 演示' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '五幕材质变化与移动端场景、Credits 及商品浮层界面',
@@ -698,7 +698,7 @@ export const archiveProjects = [
       },
       {
         title: 'Voices on Mars', meta: '2021 · SKP-S 春夏 · Babylon.js · Draco glTF · Howler.js',
-        description: '音乐节奏控制六幕影像的转场。观众在后台为角色换装，新的造型随即出现在交互 MV 中。',
+        description: '以音乐节奏驱动六幕实时影像转场，将后台角色换装界面与交互 MV 视觉打通，让造型切换即时映射至三维舞台。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-voices-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-voices-poster.jpg`, duration: '02:43', caption: '声画同步实时交互 MV 与六幕空间转场演示' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '交互 MV 场景与 Backstage 角色换装同步界面',
@@ -710,7 +710,7 @@ export const archiveProjects = [
       },
       {
         title: '2022 SKP-S 秋上新 · 无界之界', meta: 'SKP-S 秋上新 · Blender · Babylon.js · MoveNet AR',
-        description: '在深色数字植物之间展示虚拟服装。观众可以旋转查看服装细节，也可以借助人体姿态识别进入 AR 试穿。',
+        description: '以克制的深色界面烘托有机数字植物雕塑与虚拟织物细节，顺畅衔接多角度三维检视与 AR 试穿体验。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2022-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2022-lead.jpg`, duration: '00:15', caption: '有机数字植物雕塑与虚拟服装动态主视觉' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '三维植物雕塑场景，与入口、Lookbook 及单品移动端界面',
@@ -722,7 +722,7 @@ export const archiveProjects = [
       },
       {
         title: '2023 SKP-S 秋冬上新 · 银裳梦之境', meta: 'SKP-S 秋冬上新 · Babylon.js · CLO 3D · WebGL',
-        description: '清水混凝土穹顶围合出银色秀场。观众可以自由漫游、切换走秀镜头，或打开模特型录查看服装信息。',
+        description: '清水混凝土穹顶围合出银色秀场，通过低干扰的镜头切换控件与悬浮型录卡片，在极简建筑空间中平衡漫游体验与服装信息呈现。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2023-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2023-poster.jpg`, duration: '00:25', caption: '清水混凝土穹顶漫游、走秀模特、三维型录浮层与双舞者实机演示' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '舞者动态场景，与首页、自由漫游及模特型录移动端界面',
@@ -734,7 +734,7 @@ export const archiveProjects = [
       },
       {
         title: 'Nike AF1 Hotel', meta: '2022 · Air Force 1 四十周年 · Babylon.js · Draco · KTX2',
-        description: '以解构的 Air Force 1 鞋体作为前厅的视觉中心。观众从这里进入不同主题空间，浏览全球联名作品和大中华区创意单元。',
+        description: '以解构的 Air Force 1 鞋体作为前厅视觉锚点，借清晰的导览动线与空间标识串联九座风格各异的全球联名及创意主题展厅。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-nike-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-nike-poster.jpg`, duration: '01:50', caption: '解构球鞋前厅与九座全球联名及创意单元主题空间完整体验' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: 'PRONOUNCE 珀琅汐与 Her Room 主题空间运镜片段',
