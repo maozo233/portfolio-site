@@ -250,7 +250,7 @@ const linkcard = {
   title: '联卡 · AI 数字名片', subtitle: '产品界面与模块化视觉系统',
   image: `${MEDIA_BASE}/images/archive-linkcard.jpg`, imagePosition: 'left center', alt: '联卡的模块化数字名片、AI 对话与 PC 端配置台界面',
   previewRole: '产品界面主导 · 多端交互设计 · 组件与动效规范',
-  description: '访客扫码或打开短链，即可浏览品牌内容、访问社交主页，或与名片中的 AI 对话。名片维护者在桌面端编辑各个模块，随时预览访客在手机上看到的页面。',
+  description: '面向品牌与个人创作者的 AI 数字名片产品，涵盖移动端展示交互与桌面端可视化配置台。将内容聚合、社媒入口与 AI 对话整合进同一套简约的模块化视觉系统中。',
   role: '产品界面主导 · 多端交互设计 · 组件与动效规范',
   scope: '移动端 H5 与 AI 对话 · 桌面配置台 · 主题模板',
   workflow: 'Figma · After Effects',
@@ -258,7 +258,7 @@ const linkcard = {
   lead: { type: 'image', src: `${MEDIA_BASE}/images/linkcard-hero.jpg`, width: 1972, height: 690, alt: '联卡 AI 数字名片与智能体配置平台双端总览' },
   sections: [{
     layout: 'stage-pair',
-    title: '从一张名片进入对话',
+    title: '从一张名片进入了解一个品牌或个人',
     body: '名片以黑白为底，亮黄标记主要交互入口。访客可以从品牌展示或个人名片进入对话，选择文字或语音输入，也可以直接访问社交主页。',
     caption: '品牌名片与社交入口，以及从个人名片进入 AI 对话的过程',
     media: [
@@ -267,7 +267,7 @@ const linkcard = {
     ]
   }, {
     layout: 'wide',
-    title: '编辑时看见手机端效果',
+    title: '后台编辑实时化',
     body: '配置台左侧固定手机预览，中间切换内容模块，右侧编辑当前卡片。编辑卡片内容时，左侧同步显示修改结果，无需在编辑页和预览页之间来回切换。',
     media: [{
       type: 'image', src: `${MEDIA_BASE}/images/linkcard-pc-suite.jpg`, width: 1972, height: 1220,
@@ -513,7 +513,7 @@ export const archiveProjects = [
     previewRole: '汽水儿播客专题视觉、白日梦行 VI 与 Lazyholder 角色插画', countUnit: '项',
     works: [
       {
-        title: '汽水儿播客 · 专题横幅', meta: '播客专题横幅与实验字体排版 · 7 组（可横滑）', plateLayout: 'rail', plateRailCols: 2.5, plateRailColsMobile: 1.45, ratio: '1 / 1',
+        title: '汽水儿播客 · 专题横幅', meta: '播客专题横幅 · 实验字体排版 · 7 组', plateLayout: 'rail', plateRailCols: 2.5, plateRailColsMobile: 1.45, ratio: '1 / 1',
         description: '为首页推荐位设计的 7 组、共 14 幅横幅。根据每档节目的语气，调整汉字结构、纹理密度和标题节奏。',
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-banner-01.jpg`, caption: '01 ·《下个路口》与《溺在时间海》' },
@@ -526,9 +526,9 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '罗素《前往幸福之路》', meta: '汽水儿播客专题 Banner 与全系列封面 · 16 幅（可横滑）', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
+        title: '罗素《前往幸福之路》', meta: '汽水儿播客专题 · 横幅与系列封面 · 16 幅', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
         description: '一条黑色弧线穿过高饱和橙色画面，在专题横幅、原文篇与解读篇封面中不断改变位置和尺度。',
-        lead: { type: 'image', src: `${MEDIA_BASE}/images/graphic-russell-banner.jpg`, width: 1920, height: 840, ratio: '16 / 7', caption: '站内横版专题 Banner — 蓝天橙弧宽幅视觉' },
+        lead: { type: 'image', src: `${MEDIA_BASE}/images/graphic-russell-banner.jpg`, width: 1920, height: 840, ratio: '16 / 7', caption: '横版专题图 · 蓝天橙弧宽幅视觉' },
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-russell-01.jpg`, caption: '01 · 专辑主视觉' },
           { src: `${MEDIA_BASE}/images/graphic-russell-02.jpg`, caption: '02 · 第一章 原文' },
@@ -549,9 +549,9 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '《金瓶梅 · 没有神明的地方》', meta: '文艺负薪 × Cheer Studio 播客视觉 · 全 32 幅（可横滑）', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
+        title: '《金瓶梅 · 没有神明的地方》', meta: '文艺负薪 × Cheer Studio · 播客专题视觉 · 32 幅', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
         description: '以暖色宣纸为底，手写书名、枯枝红梅和深色剪影贯穿专辑主视觉与第一季 31 期节目封面。',
-        lead: { type: 'image', src: `${MEDIA_BASE}/images/graphic-jpm-banner.jpg`, width: 1920, height: 840, ratio: '16 / 7', caption: '站内横版专题 Banner — 枯枝红梅与手写书名' },
+        lead: { type: 'image', src: `${MEDIA_BASE}/images/graphic-jpm-banner.jpg`, width: 1920, height: 840, ratio: '16 / 7', caption: '横版专题图 · 枯枝红梅与手写书名' },
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-jpm-00.jpg`, caption: '专辑主视觉' },
           ...Array.from({ length: 31 }, (_, i) => {
@@ -562,15 +562,15 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '白日梦行 daydreamwalk', meta: '品牌标识与 VI 延展 · 2 幅', cols: 2, ratio: '3 / 2',
+        title: '白日梦行 daydreamwalk', meta: '品牌标识 · VI 延展 · 2 幅', cols: 2, ratio: '3 / 2',
         description: '从落日与水面浮波中提炼标识，搭配定制宋体字形。为标识制定黑白反色规范，并将它应用于双面名片和手账腰封。',
         plates: [
-          { src: `${MEDIA_BASE}/images/graphic-ddw-identity.jpg`, label: '图 01 · 标志制图规范与黑白反色', caption: '图 01 · 标志标准制图网格、黑白反色与单色图形规范' },
-          { src: `${MEDIA_BASE}/images/graphic-ddw-applications.jpg`, label: '图 02 · 纸品名片与手账延展应用', caption: '图 02 · 双面黑白名片、信纸条与布面手账腰封应用' }
+          { src: `${MEDIA_BASE}/images/graphic-ddw-identity.jpg`, label: '标志制图规范与黑白反色', caption: '标志标准制图网格、黑白反色与单色图形规范' },
+          { src: `${MEDIA_BASE}/images/graphic-ddw-applications.jpg`, label: '纸品名片与手账延展应用', caption: '双面黑白名片、信纸条与布面手账腰封应用' }
         ]
       },
       {
-        title: 'Lazyholder 角色插画', meta: '角色设定与造型变体 · 全 9 幅（可横滑）', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
+        title: 'Lazyholder 角色插画', meta: '角色设定 · 造型变体 · 9 幅', plateLayout: 'rail', plateRailCols: 3.45, ratio: '1 / 1',
         description: '为 Tanuki、Fox 和 Cat 设计九幅头像。以明快的平涂色块统一画面，借服饰和道具变化区分角色。',
         plates: [
           { src: `${MEDIA_BASE}/images/graphic-lh-07.jpg`, caption: '01 · Tanuki 狸猫' },
@@ -592,12 +592,12 @@ export const archiveProjects = [
     image: `${MEDIA_BASE}/images/archive-ui.jpg?v=20261222f`,
     detailTitle: '界面设计 - 存档 · 3 项', scope: '移动端小程序 UI · 交互动效 · 视觉规范',
     description: '三组移动端小程序设计，分别处理限量发售中的资格核验、伴学设备的内容浏览，以及商业会员的身份识别。',
-    previewRole: '东安市场球鞋抽签、AI 伴学机与 ARTPARK 大融城移动端界面设计', countUnit: '项',
+    previewRole: '东安市场球鞋抽签、水木百问 AI 伴学机与 ARTPARK 大融城移动端界面', countUnit: '项',
     works: [
       {
         title: '东安市场 · Luxemporium 球鞋抽签', meta: '2022 · 潮流零售 · 限量抽签小程序界面提案',
         description: '限量球鞋发售小程序提案。黑白字形与细线划分商品、尺码和抽签信息，展示从选码登记到中签核销、门店验证的流程。',
-        lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-dongan-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '东安市场 Luxemporium — 限量发售页、尺码抽屉、# Signed Up 登记成功与 # Got Em 核销码' },
+        lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-dongan-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '限量发售页、尺码抽屉、# Signed Up 登记成功与 # Got Em 核销码' },
         extraMedia: {
           cols: 2, ratio: '4 / 3', caption: '限时支付确认订单与个人中心订单流，以及消息通知筛选与门店线下核销平台',
           items: [
@@ -609,7 +609,7 @@ export const archiveProjects = [
       {
         title: '水木百问 AI 伴学机', meta: '2024–2025 · 智能硬件 · 伴学移动端小程序 UI',
         description: '为家长与学伴设计配套小程序。学习内容按学龄和教材分类，课程播放与每日打卡衔接，方便回到日常学习任务。',
-        lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-banxueji-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '水木百问 AI 伴学机 — 首页内容聚合、同步教材分类、课程详情与每日学习计划核心界面' },
+        lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-banxueji-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '首页内容聚合、同步教材分类、课程详情与每日学习计划界面' },
         extraMedia: {
           cols: 2, ratio: '4 / 3', caption: '热门搜索与课表排序管理，以及学习计划空态引导与已添加计划态对照',
           items: [
@@ -619,11 +619,11 @@ export const archiveProjects = [
         }
       },
       {
-        title: 'ARTPARK 大融城小程序', meta: '2025 · 北京中关村 · 商业空间小程序 UI 与动效',
+        title: 'ARTPARK 大融城小程序', meta: '2025 · 商业空间 · 小程序 UI 与动效',
         description: '将品牌的四瓣花形延展至入口卡片、异形底栏与开屏动效。三档会员卡通过不同的金属虹彩效果区分等级。',
-        lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-artpark-screens.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: 'ARTPARK 大融城 — 首页导览、活动内容流与金卡 / 白金卡会员中心核心界面' },
+        lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-artpark-screens.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '首页导览、活动内容流与金卡、白金卡会员中心界面' },
         extraMedia: {
-          cols: 2, ratio: '4 / 3', caption: '品牌四瓣开屏与页面切换静音循环动效，以及银卡 / 金卡 / 白金卡三档会员卡面',
+          cols: 2, ratio: '4 / 3', caption: '品牌四瓣开屏与页面切换静音循环动效，以及银卡、金卡与白金卡三档会员卡面',
           items: [
             { type: 'video', loop: true, src: `${MEDIA_BASE}/video/ui-artpark-motion.mp4`, poster: `${MEDIA_BASE}/images/ui-artpark-motion.jpg`, width: 1280, height: 960, alt: 'ARTPARK 大融城四瓣开屏动画与首页交互跳转双屏循环' },
             { type: 'image', src: `${MEDIA_BASE}/images/ui-artpark-cards.jpg`, width: 1280, height: 960, alt: 'ARTPARK 大融城银卡、金卡与白金卡三档金属虹彩会员卡面特写' }
@@ -637,16 +637,16 @@ export const archiveProjects = [
     collectionLayout: 'flow',
     detailTitle: '独立桌面应用 - 存档 · 2 项', scope: '独立桌面应用规范 · UI 系统 · AI 辅助工程',
     description: '两款 Windows 桌面工具，分别探索自动化任务遇到异常时如何交还控制权，以及小窗如何显示持续变化的运行状态。',
-    previewRole: 'AutoTaTa 与 holodori-AutoFish：产品规范、组件系统与 AI 辅助工程', countUnit: '项',
+    previewRole: 'AutoTaTa 与 holodori-AutoFish 产品规范、组件系统与 AI 辅助工程', countUnit: '项',
     image: `${MEDIA_BASE}/images/archive-app.jpg?v=20261230a`,
     works: [
       {
-        title: 'AutoTaTa · 塔塔冒险队桌面工具', meta: '2026 · Windows / PySide6 · 产品规范 / 组件系统 / AI 辅助工程',
+        title: 'AutoTaTa · 塔塔冒险队桌面工具', meta: '2026 · Windows · PySide6 · 产品规范 · 组件系统 · AI 辅助工程',
         description: '集中管理上阵、钓鱼、寻宝与漂流大赛。寻宝界面标明概率估算的适用范围，遇到未知格或异常状态时暂停运行，交由用户处理。',
         lead: {
           type: 'image', src: `${MEDIA_BASE}/images/app-autotata-overview.jpg`, ratio: '16 / 10', width: 1920, height: 1200,
           alt: 'AutoTaTa 主页、一键上阵、寻宝辅助、自动钓鱼与漂流大赛全模块界面错落总览',
-          caption: 'AutoTaTa — 任务主页、一键上阵、寻宝辅助、自动钓鱼与漂流大赛全模块界面总览'
+          caption: '任务主页、一键上阵、寻宝辅助、自动钓鱼与漂流大赛全模块界面总览'
         },
         extraMedia: [
           {
@@ -657,7 +657,7 @@ export const archiveProjects = [
             ]
           },
           {
-            cols: 1, ratio: '4 / 3', caption: '设计系统规范：品牌多尺寸文字图标、业务渔具与线性图标集、Chiron GoRound TC 字体层级、12 项绑定色彩变量与核心业务控件',
+            cols: 1, ratio: '4 / 3', caption: '设计系统规范：品牌多尺寸图标、业务线性图标集、Chiron GoRound TC 字体层级、色彩变量与核心业务控件',
             items: [
               { type: 'image', src: `${MEDIA_BASE}/images/app-autotata-system.jpg`, width: 1600, height: 1200, alt: 'AutoTaTa 完整设计系统：图标、字体层级、色彩变量与核心业务控件' }
             ]
@@ -665,15 +665,15 @@ export const archiveProjects = [
         ]
       },
       {
-        title: 'holodori-AutoFish · 钓鱼助手原型', meta: '2026 · Windows / Qt Quick · 状态机交互 / 动效规范 · 原型',
+        title: 'holodori-AutoFish · 钓鱼助手原型', meta: '2026 · Windows · Qt Quick · 状态机交互 · 动效规范 · 原型',
         description: '以蓝白卡片和细微动效区分待机、等待咬饵、控鱼和缺饵暂停四种状态。运行时淡化并锁定暂时无法调整的设置。',
         lead: {
           type: 'video', loop: true, src: `${MEDIA_BASE}/video/app-holo-flow.mp4?v=20261223h`, poster: `${MEDIA_BASE}/images/app-holo-flow-poster.jpg`, ratio: '16 / 10', width: 1440, height: 900,
           alt: 'holodori-AutoFish 主界面完整四态交互周期循环演示',
-          caption: 'holodori-AutoFish — 主界面待机、等待咬饵、控鱼与缺饵暂停四态完整交互周期动态演示'
+          caption: '主界面待机、等待咬饵、控鱼与缺饵暂停四态交互周期循环演示'
         },
         extraMedia: {
-          cols: 1, ratio: '4 / 3', caption: 'holodori-AutoFish 共享组件矩阵与核心色彩 Token 规范（操作胶囊 / 开关工具栏 / 品牌标题栏 / 色板）',
+          cols: 1, ratio: '4 / 3', caption: '共享组件矩阵与色彩 Token 规范：操作胶囊、开关工具栏、品牌标题栏与色板',
           items: [
             { type: 'image', src: `${MEDIA_BASE}/images/app-holo-system.jpg`, width: 1600, height: 1200, alt: 'holodori-AutoFish 共享组件矩阵与核心色彩 Token 规范' }
           ]
@@ -686,13 +686,13 @@ export const archiveProjects = [
     collectionLayout: 'flow',
     detailTitle: '数字体验 - 存档 · 5 项', scope: '实时体验视觉 · 界面系统 · 技术美术',
     description: '四季 SKP-S 型录分别以雕塑、音乐、虚拟试穿与走秀组织商品浏览。Nike AF1 Hotel 则将不同联名系列分布在九个主题空间中。',
-    previewRole: 'SKP-S 四季互动型录与 Nike AF1 Hotel · 实时三维、界面与技术美术', countUnit: '项',
+    previewRole: 'SKP-S 四季互动型录与 Nike AF1 Hotel 实时三维、界面与技术美术', countUnit: '项',
     image: `${MEDIA_BASE}/images/archive-digital.jpg?v=20261230a`,
     works: [
       {
-        title: 'Chaos On Mars', meta: '2020 · SKP-S 秋冬 · Maya / Babylon.js / WebGL / GLSL',
+        title: 'Chaos On Mars', meta: '2020 · SKP-S 秋冬 · Maya · Babylon.js · WebGL · GLSL',
         description: '将 SKP-S 的线下装置、陶身体剧场的三维扫描和现代舞动作捕捉结合，形成五幕动态雕塑。观众在手机上切换场景，打开浮层查看对应单品。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-chaos-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-chaos-poster.jpg`, duration: '01:09', caption: 'Chaos On Mars — 5 幕流行趋势雕塑空间、陶身体剧场动捕与移动端杂志化 Lookbook 演示' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-chaos-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-chaos-poster.jpg`, duration: '01:09', caption: '五幕流行趋势雕塑空间、陶身体剧场动捕与移动端杂志化 Lookbook 演示' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '五幕材质变化与移动端场景、Credits 及商品浮层界面',
           items: [
@@ -702,9 +702,9 @@ export const archiveProjects = [
         }
       },
       {
-        title: 'Voices on Mars', meta: '2021 · SKP-S 春夏 · Babylon.js / Draco glTF / Howler.js',
+        title: 'Voices on Mars', meta: '2021 · SKP-S 春夏 · Babylon.js · Draco glTF · Howler.js',
         description: '音乐节奏控制六幕影像的转场。观众在后台为角色换装，新的造型随即出现在交互 MV 中。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-voices-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-voices-poster.jpg`, duration: '02:43', caption: 'Voices on Mars — 声画同步实时交互 MV 与全部 6 幕空间转场演示' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-voices-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-voices-poster.jpg`, duration: '02:43', caption: '声画同步实时交互 MV 与六幕空间转场演示' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '交互 MV 场景与 Backstage 角色换装同步界面',
           items: [
@@ -714,9 +714,9 @@ export const archiveProjects = [
         }
       },
       {
-        title: '2022 SKP-S 秋上新 · 无界之界', meta: 'Blender / Babylon.js / MoveNet AR',
+        title: '2022 SKP-S 秋上新 · 无界之界', meta: 'SKP-S 秋上新 · Blender · Babylon.js · MoveNet AR',
         description: '在深色数字植物之间展示虚拟服装。观众可以旋转查看服装细节，也可以借助人体姿态识别进入 AR 试穿。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2022-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2022-lead.jpg`, duration: '00:15', caption: '2022 SKP-S 秋上新 — 无界之界有机数字植物雕塑与虚拟服装动态主视觉' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2022-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2022-lead.jpg`, duration: '00:15', caption: '有机数字植物雕塑与虚拟服装动态主视觉' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '三维植物雕塑场景，与入口、Lookbook 及单品移动端界面',
           items: [
@@ -726,9 +726,9 @@ export const archiveProjects = [
         }
       },
       {
-        title: '2023 SKP-S 秋冬上新 · 银裳梦之境', meta: 'Babylon.js / CLO 3D / WebGL',
+        title: '2023 SKP-S 秋冬上新 · 银裳梦之境', meta: 'SKP-S 秋冬上新 · Babylon.js · CLO 3D · WebGL',
         description: '清水混凝土穹顶围合出银色秀场。观众可以自由漫游、切换走秀镜头，或打开模特型录查看服装信息。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2023-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2023-poster.jpg`, duration: '00:25', caption: '2023 SKP-S 秋冬上新 — 清水混凝土穹顶漫游、走秀模特与 3D 型录 Credit 浮层及双舞者实机演示' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2023-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2023-poster.jpg`, duration: '00:25', caption: '清水混凝土穹顶漫游、走秀模特、三维型录浮层与双舞者实机演示' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: '舞者动态场景，与首页、自由漫游及模特型录移动端界面',
           items: [
@@ -738,9 +738,9 @@ export const archiveProjects = [
         }
       },
       {
-        title: 'Nike AF1 Hotel', meta: '2022 · Air Force 1 40 周年 · Babylon.js / Draco / KTX2',
+        title: 'Nike AF1 Hotel', meta: '2022 · Air Force 1 四十周年 · Babylon.js · Draco · KTX2',
         description: '以解构的 Air Force 1 鞋体作为前厅的视觉中心。观众从这里进入不同主题空间，浏览全球联名作品和大中华区创意单元。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-nike-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-nike-poster.jpg`, duration: '01:50', caption: 'Nike AF1 Hotel — 解构球鞋前厅与 9 座全球联名及创意单元主题空间完整体验演示' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-nike-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-nike-poster.jpg`, duration: '01:50', caption: '解构球鞋前厅与九座全球联名及创意单元主题空间完整体验' },
         extraMedia: {
           cols: 2, ratio: '16 / 9', caption: 'PRONOUNCE 珀琅汐与 Her Room 主题空间运镜片段',
           items: [
@@ -756,22 +756,22 @@ export const archiveProjects = [
     collectionLayout: 'flow',
     detailTitle: '现场视觉 - 存档 · 5 组', scope: '舞台动态视觉 · 实时生成影像 · 超宽主屏母版',
     description: '从户外三联竖屏到秀场环幕，五场演出分别以舞台尺度、演员动线与现场光线确定影像的构图和节奏。',
-    previewRole: '751 开幕大秀、北服 SeeYou / YDY 与濮院时装周（2024 / 2025）舞台视觉', countUnit: '组',
+    previewRole: '751 开幕大秀、北服联合展演与濮院时装周舞台动态视觉', countUnit: '组',
     image: `${MEDIA_BASE}/images/archive-live.jpg?v=20261230a`,
     works: [
       {
-        title: '751 国际设计节开幕大秀', meta: '2021 · 751 设计之夜 · TouchDesigner / 3072×896 主屏',
+        title: '751 国际设计节开幕大秀', meta: '2021 · 751 设计之夜 · TouchDesigner · 3072×896 主屏',
         description: '在户外工业空间的三联竖屏上，为六组设计师品牌分别设计高饱和度的生成影像，配合乐队演奏和现代舞表演。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-751-reel.mp4`, poster: `${MEDIA_BASE}/images/live-751-poster.jpg`, duration: '01:15', caption: '751 国际设计节开幕大秀 — 户外工业空间三联竖屏与设计之夜现场实拍' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-751-reel.mp4`, poster: `${MEDIA_BASE}/images/live-751-poster.jpg`, duration: '01:15', caption: '户外工业空间三联竖屏与设计之夜现场实拍' },
         extraMedia: [
           {
-            cols: 1, ratio: '24 / 7', caption: '主屏原始视觉母版：3072×896 超宽 TouchDesigner 实时大屏 6 品牌篇章循环（UooYaa / BronzeLucia / ParticleFever / Donsee10 / Shadowvoxel / Damowang）',
+            cols: 1, ratio: '24 / 7', caption: '3072×896 超宽主屏视觉母版，六组品牌篇章实时循环',
             items: [
               { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-751-td-wide.mp4`, poster: `${MEDIA_BASE}/images/live-751-td-wide.jpg`, width: 1200, height: 350, alt: '751 国际设计节 3072×896 超宽 TouchDesigner 主屏原始视觉母版循环' }
             ]
           },
           {
-            cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时节点工程结构，与开幕大秀现场舞台摄影',
+            cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时节点工程，与开幕大秀舞台现场',
             items: [
               { type: 'image', src: `${MEDIA_BASE}/images/live-751-td.jpg`, width: 1280, height: 720, alt: '751 国际设计节 TouchDesigner 实时节点工程结构图' },
               { type: 'image', src: `${MEDIA_BASE}/images/live-751-stage.jpg`, width: 1280, height: 720, alt: '751 国际设计节开幕大秀现场舞台摄影' }
@@ -780,18 +780,18 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '北服联合展演 · See You In Another Galaxy', meta: '2021 · 北京服装学院 · TouchDesigner / 2096×1048 主屏',
+        title: '北服联合展演 · See You In Another Galaxy', meta: '2021 · 北京服装学院 · TouchDesigner · 2096×1048 主屏',
         description: '六幕宽幅影像将现场机位画面与高对比光束矩阵结合，跟随乐队演出和模特走秀切换节奏。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-bift-reel.mp4`, poster: `${MEDIA_BASE}/images/live-bift-poster.jpg`, duration: '02:13', caption: 'See You In Another Galaxy — 秀场灯光矩阵、实时大屏与乐队联合展演实拍' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-bift-reel.mp4`, poster: `${MEDIA_BASE}/images/live-bift-poster.jpg`, duration: '02:13', caption: '秀场灯光矩阵、实时大屏与乐队联合展演实拍' },
         extraMedia: [
           {
-            cols: 1, ratio: '2 / 1', caption: '主屏原始视觉母版：2096×1048 宽幅 TouchDesigner 实时大屏 6 幕循环（GALAXY sc01–06）',
+            cols: 1, ratio: '2 / 1', caption: '2096×1048 宽幅主屏视觉母版，六幕篇章实时循环',
             items: [
               { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-seeyou-td-wide.mp4`, poster: `${MEDIA_BASE}/images/live-seeyou-td-wide.jpg`, width: 1200, height: 600, alt: 'See You In Another Galaxy 2096×1048 宽幅 TouchDesigner 主屏原始视觉母版循环' }
             ]
           },
           {
-            cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时节点工程结构，与秀场高光舞台摄影',
+            cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时节点工程，与展演舞台现场',
             items: [
               { type: 'image', src: `${MEDIA_BASE}/images/live-bift-td.jpg`, width: 1280, height: 720, alt: 'See You In Another Galaxy TouchDesigner 实时节点工程结构图' },
               { type: 'image', src: `${MEDIA_BASE}/images/live-bift-stage.jpg`, width: 1280, height: 720, alt: 'See You In Another Galaxy 高光舞台摄影' }
@@ -800,18 +800,18 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '北服联合展演 · YDY', meta: '2021 · 北京服装学院 · TouchDesigner / 3072×854 主屏',
+        title: '北服联合展演 · YDY', meta: '2021 · 北京服装学院 · TouchDesigner · 3072×854 主屏',
         description: '以超宽 LED 屏为各品牌建立共用画幅，分别设计动态背景。屏幕中的色彩与运动衬出纯白 T 台上的人物轮廓。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-ydy-reel.mp4`, poster: `${MEDIA_BASE}/images/live-ydy-poster.jpg`, duration: '01:15', caption: '北服联合展演 YDY — 超宽幅主屏视觉与纯白 T 台现场实拍' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-ydy-reel.mp4`, poster: `${MEDIA_BASE}/images/live-ydy-poster.jpg`, duration: '01:15', caption: '超宽幅主屏视觉与纯白 T 台现场实拍' },
         extraMedia: [
           {
-            cols: 1, ratio: '36 / 10', caption: '主屏原始视觉母版：3072×854 超宽 TouchDesigner 实时大屏 6 品牌篇章循环（LALABOBO / URAMON / Luckycarp / Cicho / Maison / MackZheng）',
+            cols: 1, ratio: '36 / 10', caption: '3072×854 超宽主屏视觉母版，六组品牌篇章实时循环',
             items: [
               { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-ydy-td-wide.mp4`, poster: `${MEDIA_BASE}/images/live-ydy-td-wide.jpg`, width: 1260, height: 350, alt: '北服 YDY 3072×854 超宽 TouchDesigner 主屏原始视觉母版循环' }
             ]
           },
           {
-            cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时节点工程结构，与现场高光舞台摄影',
+            cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时节点工程，与 T 台舞台现场',
             items: [
               { type: 'image', src: `${MEDIA_BASE}/images/live-ydy-stage-loop.jpg`, width: 1280, height: 720, alt: '北服 YDY TouchDesigner 实时节点工程结构图' },
               { type: 'image', src: `${MEDIA_BASE}/images/live-ydy-stage.jpg`, width: 1280, height: 720, alt: '北服 YDY 现场高光舞台摄影' }
@@ -820,11 +820,11 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '濮院时装周 2024 ·《新生》开幕秀', meta: '濮院时尚古镇 · 虚实双相开幕秀',
+        title: '濮院时装周 2024 ·《新生》开幕秀', meta: '濮院时尚古镇 · 虚实双相开幕秀 · TouchDesigner',
         description: '以古镇木构廊柱和夜间水域为背景，多块竖屏上的数字人影与实时生成图形交替出现。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan-poster.jpg`, duration: '01:55', caption: '濮院时装周 2024 — 《新生》虚实双相开幕秀现场实拍' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan-poster.jpg`, duration: '01:55', caption: '古镇木构廊柱与夜间水域虚实双相开幕秀实拍' },
         extraMedia: {
-          cols: 2, ratio: '16 / 9', caption: '古建廊柱多竖屏动态高光，与 2024 开幕秀现场摄影',
+          cols: 2, ratio: '16 / 9', caption: '古建廊柱多竖屏动态片段，与开幕秀舞台现场',
           items: [
             { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-puyuan2024-loop.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan2024-loop.jpg`, width: 960, height: 540, alt: '濮院时装周 2024 古建廊柱多竖屏动态高光循环' },
             { type: 'image', src: `${MEDIA_BASE}/images/live-puyuan-stage1.jpg`, width: 1280, height: 720, alt: '濮院时装周 2024 古建廊柱与开幕秀现场摄影' }
@@ -832,11 +832,11 @@ export const archiveProjects = [
         }
       },
       {
-        title: '濮院时装周 2025 · 秀场视觉', meta: '濮院时尚古镇 · 爵士身体音乐剧场 / 户外环幕',
+        title: '濮院时装周 2025 · 秀场视觉', meta: '濮院时尚古镇 · 爵士身体音乐剧场 · 户外环幕',
         description: '为爵士身体音乐剧场和户外环幕大秀分别设计超宽幅影像，根据现场灯光与不同观看角度调整画面层次。',
-        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan2025-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan2025-poster.jpg`, duration: '01:37', caption: '濮院时装周 2025 — Mr.Miss × 密扇 × 北京现代舞团爵士身体音乐剧场现场实拍' },
+        lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan2025-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan2025-poster.jpg`, duration: '01:37', caption: 'Mr.Miss × 密扇 × 北京现代舞团爵士身体音乐剧场实拍' },
         extraMedia: {
-          cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时音频分析与多屏分控节点录屏，与 2025 舞台全景摄影',
+          cols: 2, ratio: '16 / 9', caption: 'TouchDesigner 实时音频分析与多屏分控录屏，与户外冷蓝环幕全景',
           items: [
             { type: 'video', loop: true, src: `${MEDIA_BASE}/video/live-puyuan2025-loop.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan2025-loop.jpg`, width: 960, height: 540, alt: '濮院时装周 2025 TouchDesigner 多屏分控节点工程录屏循环' },
             { type: 'image', src: `${MEDIA_BASE}/images/live-puyuan-stage2.jpg`, width: 1280, height: 720, alt: '濮院时装周 2025 户外冷蓝环幕与舞台全景摄影' }

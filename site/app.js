@@ -1,4 +1,4 @@
-import { projects, archiveProjects, previousProjects } from './projects.js?v=20261231d';
+import { projects, archiveProjects, previousProjects } from './projects.js?v=20270102a';
 
 // Disable context menu and media drag globally.
 document.addEventListener('contextmenu', event => event.preventDefault());
@@ -495,7 +495,7 @@ function detailMedia(media) {
         playlistNav.setAttribute('role', 'group');
         playlistNav.setAttribute('aria-label', '切换篇章视频');
         const buttons = media.playlist.map((track, idx) => {
-          const btn = element('button', 'collection-pill detail-playlist-item');
+          const btn = element('button', 'collection-pill detail-playlist-item roll-trigger');
           btn.type = 'button';
           btn.setAttribute('aria-pressed', String(idx === 0));
           const icon = element('span', 'collection-pill-icon');
@@ -503,13 +503,18 @@ function detailMedia(media) {
           icon.innerHTML = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.25 3.1L10.75 7L4.25 10.9V3.1Z"/></svg>';
           const match = track.label.match(/^(\d+)\s+(.+)$/);
           if (match) {
-            btn.append(
-              icon,
-              element('span', 'collection-pill-num mono', match[1]),
-              element('span', 'collection-pill-title', match[2])
-            );
+            const numEl = element('span', 'collection-pill-num mono', match[1]);
+            const titleEl = element('span', 'collection-pill-title', match[2]);
+            numEl.setAttribute('data-roll-label', '');
+            titleEl.setAttribute('data-roll-label', '');
+            setRollingLabel(numEl, match[1]);
+            setRollingLabel(titleEl, match[2]);
+            btn.append(icon, numEl, titleEl);
           } else {
-            btn.append(icon, element('span', 'collection-pill-title', track.label));
+            const titleEl = element('span', 'collection-pill-title', track.label);
+            titleEl.setAttribute('data-roll-label', '');
+            setRollingLabel(titleEl, track.label);
+            btn.append(icon, titleEl);
           }
           btn.addEventListener('click', () => {
             buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === idx)));
@@ -648,17 +653,20 @@ function createCollectionIndex(works, onSelect, initialActive = -1) {
   nav.setAttribute('aria-label', '合集目录');
   const rail = element('div', 'collection-index-rail');
   const buttons = works.map((work, idx) => {
-    const btn = element('button', 'collection-pill');
+    const btn = element('button', 'collection-pill roll-trigger');
     btn.type = 'button';
     btn.setAttribute('aria-pressed', String(idx === initialActive));
     const icon = element('span', 'collection-pill-icon');
     icon.setAttribute('aria-hidden', 'true');
     icon.innerHTML = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 5.2L7 2.5L12 5.2L7 7.9L2 5.2Z"/><path d="M2 8.2L7 10.9L12 8.2"/></svg>';
-    btn.append(
-      icon,
-      element('span', 'collection-pill-num mono', String(idx + 1).padStart(2, '0')),
-      element('span', 'collection-pill-title', work.title)
-    );
+    const numText = String(idx + 1).padStart(2, '0');
+    const numEl = element('span', 'collection-pill-num mono', numText);
+    const titleEl = element('span', 'collection-pill-title', work.title);
+    numEl.setAttribute('data-roll-label', '');
+    titleEl.setAttribute('data-roll-label', '');
+    setRollingLabel(numEl, numText);
+    setRollingLabel(titleEl, work.title);
+    btn.append(icon, numEl, titleEl);
     btn.addEventListener('click', () => onSelect(idx, btn));
     return btn;
   });

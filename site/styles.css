@@ -10,6 +10,16 @@
   line-gap-override: 0%;
 }
 
+@property --glass-sweep-alpha {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+@keyframes glass-sweep-in {
+  from { background-position: 100% 0, 0 0; }
+  to { background-position: 0% 0, 0 0; }
+}
+
 :root {
   --header-height: 100px;
   --compact-header-height: 64px;
@@ -27,8 +37,11 @@
   --glass-edge-filter: blur(10px) brightness(1.08);
   --glass-pane-top: color-mix(in srgb, var(--glass-highlight) 28%, transparent);
   --glass-pane-bottom: color-mix(in srgb, var(--glass-base) 20%, transparent);
+  --glass-pane-hover-alpha: 0.58;
   --glass-pill-top: color-mix(in srgb, var(--glass-highlight) 32%, transparent);
   --glass-pill-bottom: color-mix(in srgb, var(--glass-base) 24%, transparent);
+  --glass-pill-hover-alpha: 0.64;
+  --glass-specular: color-mix(in srgb, var(--glass-highlight) 10%, transparent);
   --glass-pill-shadow: inset 0 0 0 1px rgb(255 255 255 / 68%), 0 0 0 1px rgb(32 37 42 / 6%), 0 2px 10px rgb(32 37 42 / 7%);
   --color-surface: #e9edf0;
   --project-image-radius: 6px;
@@ -42,8 +55,12 @@
   --motion-quick: 200ms;
   --motion-short: 300ms;
   --motion-standard: 400ms;
-  --motion-long: 500ms;
+  --motion-long: 650ms;
+  --motion-glass: var(--motion-long);
+  --motion-shake: 360ms;
   --motion-ease: cubic-bezier(.26, .58, .22, 1);
+  --motion-ease-enter: ease-in-out;
+  --motion-ease-shake: cubic-bezier(.36, .07, .19, .97);
   --card-fade: opacity var(--motion-short) var(--motion-ease);
   --gutter: 64px;
   --hero-side-width: 321px;
@@ -91,17 +108,26 @@
   inset: -100% 0;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(
-    180deg,
-    transparent 33.333%,
-    var(--glass-pane-top) 33.333%,
-    var(--glass-pane-bottom) 66.667%,
-    transparent 66.667%
-  );
+  --glass-sweep-alpha: 0;
+  background-color: var(--glass-pane-bottom);
+  background-image:
+    linear-gradient(90deg, rgb(248 249 250 / var(--glass-sweep-alpha)) 0%, rgb(248 249 250 / var(--glass-sweep-alpha)) 40%, rgb(248 249 250 / calc(var(--glass-sweep-alpha) * 0.42)) 46%, transparent 52%),
+    linear-gradient(180deg, transparent 33.333%, var(--glass-specular) 33.333%, transparent 66.667%);
+  background-repeat: no-repeat;
+  background-size: 250% 100%, 100% 100%;
+  background-position: 0% 0, 0 0;
   -webkit-backdrop-filter: var(--glass-filter);
   backdrop-filter: var(--glass-filter);
   -webkit-mask-image: linear-gradient(to bottom, transparent 33.333%, black 33.333%, black 66.667%, transparent 66.667%);
   mask-image: linear-gradient(to bottom, transparent 33.333%, black 33.333%, black 66.667%, transparent 66.667%);
+  transition: --glass-sweep-alpha var(--motion-glass) var(--motion-ease);
+}
+@media (hover: hover) {
+  .notice-bar:hover::before,
+  .site-header:hover + .notice-bar:not(.is-dismissed)::before {
+    --glass-sweep-alpha: var(--glass-pane-hover-alpha);
+    animation: glass-sweep-in var(--motion-glass) var(--motion-ease) forwards;
+  }
 }
 .notice-bar::after {
   content: '';
@@ -216,16 +242,26 @@ body { padding-top: calc(var(--header-height) + var(--notice-height)); transitio
   height: 200%;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(
-    180deg,
-    var(--glass-pane-top) 0%,
-    var(--glass-pane-bottom) 50%,
-    transparent 50%
-  );
+  --glass-sweep-alpha: 0;
+  background-color: var(--glass-pane-bottom);
+  background-image:
+    linear-gradient(90deg, rgb(248 249 250 / var(--glass-sweep-alpha)) 0%, rgb(248 249 250 / var(--glass-sweep-alpha)) 40%, rgb(248 249 250 / calc(var(--glass-sweep-alpha) * 0.42)) 46%, transparent 52%),
+    linear-gradient(180deg, var(--glass-specular) 0%, transparent 50%);
+  background-repeat: no-repeat;
+  background-size: 250% 100%, 100% 100%;
+  background-position: 0% 0, 0 0;
   -webkit-backdrop-filter: var(--glass-filter);
   backdrop-filter: var(--glass-filter);
   -webkit-mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 50%);
   mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 50%);
+  transition: --glass-sweep-alpha var(--motion-glass) var(--motion-ease);
+}
+@media (hover: hover) {
+  .site-header:hover::before,
+  .site-header:has(+ .notice-bar:not(.is-dismissed):hover)::before {
+    --glass-sweep-alpha: var(--glass-pane-hover-alpha);
+    animation: glass-sweep-in var(--motion-glass) var(--motion-ease) forwards;
+  }
 }
 .site-header::after {
   content: '';
@@ -266,17 +302,28 @@ body { padding-top: calc(var(--header-height) + var(--notice-height)); transitio
   padding: var(--switch-pad);
   border: 0;
   border-radius: 999px;
-  background: linear-gradient(180deg, var(--glass-pill-top), var(--glass-pill-bottom));
+  --glass-sweep-alpha: 0;
+  background-color: var(--glass-pill-bottom);
+  background-image:
+    linear-gradient(90deg, rgb(248 249 250 / var(--glass-sweep-alpha)) 0%, rgb(248 249 250 / var(--glass-sweep-alpha)) 40%, rgb(248 249 250 / calc(var(--glass-sweep-alpha) * 0.42)) 46%, transparent 52%),
+    linear-gradient(180deg, var(--glass-specular), transparent);
+  background-repeat: no-repeat;
+  background-size: 250% 100%, 100% 100%;
+  background-position: 0% 0, 0 0;
   -webkit-backdrop-filter: var(--glass-nested-filter);
   backdrop-filter: var(--glass-nested-filter);
   box-shadow: var(--glass-pill-shadow);
   color: color-mix(in srgb, var(--color-muted) 46%, transparent);
   cursor: pointer;
-  transition: box-shadow var(--motion-short) var(--motion-ease), background var(--motion-short) var(--motion-ease);
+  transition: box-shadow var(--motion-short) var(--motion-ease), --glass-sweep-alpha var(--motion-glass) var(--motion-ease);
 }
 .lang-switch:focus-visible { outline: none; box-shadow: inset 0 0 0 1.5px var(--color-accent), 0 2px 10px rgb(32 37 42 / 7%); }
 @media (hover: hover) {
-  .lang-switch:hover { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 90%), 0 3px 12px rgb(32 37 42 / 10%); }
+  .lang-switch:not(.is-rejected):hover {
+    --glass-sweep-alpha: var(--glass-pill-hover-alpha);
+    animation: glass-sweep-in var(--motion-glass) var(--motion-ease) forwards;
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 90%), 0 3px 12px rgb(32 37 42 / 10%);
+  }
 }
 .lang-switch-thumb {
   position: absolute;
@@ -302,7 +349,7 @@ body { padding-top: calc(var(--header-height) + var(--notice-height)); transitio
 }
 @media (prefers-reduced-motion: no-preference) {
   .lang-switch.is-rejected {
-    animation: lang-reject-shake 360ms cubic-bezier(.36, .07, .19, .97);
+    animation: lang-reject-shake var(--motion-shake) var(--motion-ease-shake);
   }
 }
 @keyframes lang-reject-shake {
@@ -384,7 +431,7 @@ nav a[aria-current] .roll-label-track { transform: translateY(-1lh); }
 .capsule [data-roll-label] { font: inherit; }
 .capsule-ink .roll-label-track > [aria-hidden="true"] { color: inherit; }
 [data-roll-label] { display: inline-block; height: 1lh; overflow: hidden; font: var(--type-heading); vertical-align: top; white-space: nowrap; }
-nav [data-roll-label], .back-to-top [data-roll-label], .contact-links a [data-roll-label] { font: inherit; }
+nav [data-roll-label], .back-to-top [data-roll-label], .contact-links a [data-roll-label], .collection-pill [data-roll-label] { font: inherit; }
 nav .mono[data-roll-label], .back-to-top .mono[data-roll-label], .wordmark[data-roll-label] { font: var(--type-en-label); }
 .roll-label-track { display: flex; flex-direction: column; transition: transform var(--motion-short) var(--motion-ease); }
 .roll-label-track > span { height: 1lh; line-height: 1lh; }
@@ -935,16 +982,26 @@ dialog > .form-texture { z-index: 1; }
   z-index: -1;
   pointer-events: none;
   border-radius: inherit;
-  background: linear-gradient(
-    180deg,
-    var(--glass-pane-top) 0%,
-    var(--glass-pane-bottom) 50%,
-    transparent 50%
-  );
+  --glass-sweep-alpha: 0;
+  background-color: var(--glass-pane-bottom);
+  background-image:
+    linear-gradient(90deg, rgb(248 249 250 / var(--glass-sweep-alpha)) 0%, rgb(248 249 250 / var(--glass-sweep-alpha)) 40%, rgb(248 249 250 / calc(var(--glass-sweep-alpha) * 0.42)) 46%, transparent 52%),
+    linear-gradient(180deg, var(--glass-specular) 0%, transparent 50%);
+  background-repeat: no-repeat;
+  background-size: 250% 100%, 100% 100%;
+  background-position: 0% 0, 0 0;
   -webkit-backdrop-filter: var(--glass-filter);
   backdrop-filter: var(--glass-filter);
   -webkit-mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 50%);
   mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 50%);
+  transition: --glass-sweep-alpha var(--motion-glass) var(--motion-ease);
+}
+@media (hover: hover) {
+  .dialog-toolbar:hover::before,
+  dialog.has-stuck-index:has(.collection-index.is-stuck:hover) .dialog-toolbar::before {
+    --glass-sweep-alpha: var(--glass-pane-hover-alpha);
+    animation: glass-sweep-in var(--motion-glass) var(--motion-ease) forwards;
+  }
 }
 .dialog-toolbar::after {
   content: '';
@@ -1017,10 +1074,10 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   height: 100%;
   padding: 0;
   border: 0;
-  background: rgb(20 23 28 / 12%);
+  background-color: rgb(20 23 28 / 12%);
   color: var(--color-text);
   cursor: pointer;
-  transition: opacity var(--motion-short) var(--motion-ease), background var(--motion-short) var(--motion-ease);
+  transition: opacity var(--motion-short) var(--motion-ease), background-color var(--motion-glass) var(--motion-ease);
 }
 .detail-video-shell.is-playing .detail-video-overlay { opacity: 0; pointer-events: none; }
 .detail-video-play {
@@ -1029,12 +1086,16 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   width: 64px;
   height: 64px;
   border-radius: 999px;
-  background: rgb(246 247 248 / 88%);
+  background-color: rgb(246 247 248 / 84%);
   border: 1px solid rgb(255 255 255 / 65%);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   box-shadow: 0 4px 16px rgb(13 15 20 / 16%);
-  transition: transform var(--motion-short) var(--motion-ease), color var(--motion-short) var(--motion-ease), background var(--motion-short) var(--motion-ease);
+  transition:
+    transform var(--motion-standard) var(--motion-ease),
+    color var(--motion-short) var(--motion-ease),
+    background-color var(--motion-glass) var(--motion-ease),
+    box-shadow var(--motion-glass) var(--motion-ease);
 }
 .detail-video-play svg { display: block; width: 16px; height: 18px; transform: translateX(2px); }
 .detail-video-duration {
@@ -1043,18 +1104,20 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   bottom: 16px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgb(20 23 28 / 62%);
+  background-color: rgb(20 23 28 / 60%);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   color: #f6f7f8;
   font-size: 11px;
   line-height: 16px;
   letter-spacing: .06em;
+  transition: background-color var(--motion-glass) var(--motion-ease);
 }
 .detail-video-overlay:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
 @media (hover: hover) {
-  .detail-video-overlay:hover { background: rgb(20 23 28 / 6%); }
-  .detail-video-overlay:hover .detail-video-play { transform: scale(1.06); color: var(--color-accent); background: rgb(246 247 248 / 95%); }
+  .detail-video-overlay:hover { background-color: rgb(20 23 28 / 4%); }
+  .detail-video-overlay:hover .detail-video-play { transform: scale(1.06); color: var(--color-accent); background-color: rgb(246 247 248 / 96%); box-shadow: 0 6px 20px rgb(13 15 20 / 20%); }
+  .detail-video-overlay:hover .detail-video-duration { background-color: rgb(20 23 28 / 80%); }
 }
 .detail-media video, .detail-media img { display: block; width: 100%; }
 .detail-media img { height: auto; }
@@ -1087,19 +1150,30 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   z-index: -1;
   pointer-events: none;
   opacity: 0;
-  background: linear-gradient(
-    180deg,
-    transparent 0%,
-    transparent 33.333%,
-    var(--glass-pane-top) 33.333%,
-    var(--glass-pane-bottom) 66.667%,
-    transparent 66.667%
-  );
+  --glass-sweep-alpha: 0;
+  background-color: var(--glass-pane-bottom);
+  background-image:
+    linear-gradient(90deg, rgb(248 249 250 / var(--glass-sweep-alpha)) 0%, rgb(248 249 250 / var(--glass-sweep-alpha)) 40%, rgb(248 249 250 / calc(var(--glass-sweep-alpha) * 0.42)) 46%, transparent 52%),
+    linear-gradient(180deg, transparent 0%, transparent 33.333%, var(--glass-specular) 33.333%, transparent 66.667%);
+  background-repeat: no-repeat;
+  background-size: 250% 100%, 100% 100%;
+  background-position: 0% 0, 0 0;
   -webkit-backdrop-filter: var(--glass-filter);
   backdrop-filter: var(--glass-filter);
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 33.333%, black 33.333%, black 66.667%, transparent 66.667%);
   mask-image: linear-gradient(to bottom, transparent 0%, transparent 33.333%, black 33.333%, black 66.667%, transparent 66.667%);
-  transition: opacity var(--motion-short) var(--motion-ease);
+  transition: opacity var(--motion-short) var(--motion-ease), --glass-sweep-alpha var(--motion-glass) var(--motion-ease);
+}
+@media (hover: hover) {
+  .collection-index.is-stuck:hover::before,
+  dialog.has-stuck-index:has(.dialog-toolbar:hover) .collection-index.is-stuck::before {
+    --glass-sweep-alpha: var(--glass-pane-hover-alpha);
+    animation: glass-sweep-in var(--motion-glass) var(--motion-ease) forwards;
+  }
+  .collection-index.is-stuck:hover .collection-pill:not([aria-pressed="true"]),
+  dialog.has-stuck-index:has(.dialog-toolbar:hover) .collection-index.is-stuck .collection-pill:not([aria-pressed="true"]) {
+    color: color-mix(in srgb, var(--color-text) 82%, transparent);
+  }
 }
 .collection-index::after {
   content: '';
@@ -1139,10 +1213,11 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   border: 0;
   border-radius: 999px;
   background: transparent;
+  box-shadow: inset 0 0 0 0.5px transparent, 0 0 0 0.5px transparent, 0 2px 8px transparent;
   color: var(--color-muted);
   font: var(--type-zh-label);
   cursor: pointer;
-  transition: color var(--motion-short) var(--motion-ease), padding var(--motion-standard) var(--motion-ease);
+  transition: color var(--motion-short) var(--motion-ease), padding var(--motion-standard) var(--motion-ease), box-shadow var(--motion-standard) var(--motion-ease);
 }
 .collection-index.is-stuck .collection-pill { color: color-mix(in srgb, var(--color-text) 72%, transparent); }
 .collection-pill::before {
@@ -1151,14 +1226,34 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   inset: 0;
   z-index: -1;
   border-radius: 999px;
-  background: linear-gradient(180deg, var(--glass-pill-top), var(--glass-pill-bottom));
+  --glass-sweep-alpha: 0;
+  background-color: var(--glass-pill-bottom);
+  background-image:
+    linear-gradient(90deg, rgb(248 249 250 / var(--glass-sweep-alpha)) 0%, rgb(248 249 250 / var(--glass-sweep-alpha)) 40%, rgb(248 249 250 / calc(var(--glass-sweep-alpha) * 0.42)) 46%, transparent 52%),
+    linear-gradient(180deg, var(--glass-specular), transparent);
+  background-repeat: no-repeat;
+  background-size: 250% 100%, 100% 100%;
+  background-position: 0% 0, 0 0;
   -webkit-backdrop-filter: var(--glass-nested-filter);
   backdrop-filter: var(--glass-nested-filter);
   box-shadow: inset 0 0 0 0.5px rgb(255 255 255 / 52%), 0 0 0 0.5px rgb(32 37 42 / 7%), 0 2px 8px rgb(32 37 42 / 6%);
   opacity: 0;
   transform: scale(0.88);
   pointer-events: none;
-  transition: transform var(--motion-standard) var(--motion-ease), opacity var(--motion-short) var(--motion-ease);
+  transition:
+    transform var(--motion-standard) var(--motion-ease),
+    opacity var(--motion-short) var(--motion-ease),
+    --glass-sweep-alpha var(--motion-glass) var(--motion-ease),
+    box-shadow var(--motion-short) var(--motion-ease);
+}
+@media (hover: hover) {
+  .collection-pill[aria-pressed="true"]:hover::before,
+  .collection-index.is-stuck:hover .collection-pill[aria-pressed="true"]::before,
+  dialog.has-stuck-index:has(.dialog-toolbar:hover) .collection-index.is-stuck .collection-pill[aria-pressed="true"]::before {
+    --glass-sweep-alpha: var(--glass-pill-hover-alpha);
+    animation: glass-sweep-in var(--motion-glass) var(--motion-ease) forwards;
+    box-shadow: inset 0 0 0 0.5px rgb(255 255 255 / 78%), 0 0 0 0.5px rgb(32 37 42 / 9%), 0 2px 10px rgb(32 37 42 / 8%);
+  }
 }
 .collection-pill-icon {
   flex: none;
@@ -1197,9 +1292,11 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   transform: scale(1);
 }
 .collection-pill[aria-pressed="true"] .collection-pill-num { color: var(--color-accent); }
+.collection-pill[aria-pressed="true"] [data-roll-label] > .roll-label-track { transform: none !important; }
 @media (hover: hover) {
   .collection-pill:not([aria-pressed="true"]):hover {
     color: var(--color-text);
+    box-shadow: inset 0 0 0 0.5px rgb(255 255 255 / 48%), 0 0 0 0.5px rgb(32 37 42 / 7%), 0 2px 8px rgb(32 37 42 / 6%);
   }
   .collection-pill:not([aria-pressed="true"]):hover .collection-pill-num { color: var(--color-accent); }
 }
@@ -1622,11 +1719,31 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   .detail-story-scenes .detail-composition-caption { margin-top: -10px; padding-left: 0; }
 }
 @media (max-width: 1000px) {
-  :root { --gutter: 36px; }
+  @property --glass-sweep-alpha {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+@keyframes glass-sweep-in {
+  from { background-position: 100% 0, 0 0; }
+  to { background-position: 0% 0, 0 0; }
+}
+
+:root { --gutter: 36px; }
   .experiment-section { gap: 24px; }
 }
 @media (max-width: 700px) {
-  :root {
+  @property --glass-sweep-alpha {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+@keyframes glass-sweep-in {
+  from { background-position: 100% 0, 0 0; }
+  to { background-position: 0% 0, 0 0; }
+}
+
+:root {
     --gutter: 22px;
     --type-heading: 600 14px/18px var(--font-text);
     --header-height: 56px;
@@ -1675,7 +1792,17 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   .section-heading h2 { justify-content: space-between; align-items: center; gap: 12px; }
   #archive-filters { gap: 6px; }
   .project-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 24px; }
-  :root { --project-image-radius: 4px; }
+  @property --glass-sweep-alpha {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+@keyframes glass-sweep-in {
+  from { background-position: 100% 0, 0 0; }
+  to { background-position: 0% 0, 0 0; }
+}
+
+:root { --project-image-radius: 4px; }
   .project-card { padding: 0; }
   .project-image { clip-path: inset(0 round var(--project-image-radius)); aspect-ratio: 346 / 200; }
   .project-image::after { bottom: 0; }
@@ -1884,7 +2011,17 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
   .capability-row li { white-space: normal; display: block; }
 }
 @media (max-width: 340px) {
-  :root { --gutter: 16px; }
+  @property --glass-sweep-alpha {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+@keyframes glass-sweep-in {
+  from { background-position: 100% 0, 0 0; }
+  to { background-position: 0% 0, 0 0; }
+}
+
+:root { --gutter: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -1946,8 +2083,7 @@ dialog.is-scrolled #toolbar-title { transform: translateY(0); }
 .project-image > img,
 .detail-media > img,
 .detail-media > video,
-.detail-video-shell > video,
-.detail-video-shell > .detail-video-overlay {
+.detail-video-shell > video {
   transition: opacity var(--motion-short) var(--motion-ease), transform var(--motion-standard) var(--motion-ease);
 }
 .project-image.is-loading > img,
@@ -2016,7 +2152,7 @@ body > .form-texture { display: none; }
   to { opacity: 1; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  body { animation: page-enter 650ms ease-in-out; }
+  body { animation: page-enter var(--motion-long) var(--motion-ease-enter); }
   dialog, dialog::backdrop {
     opacity: 0;
     transition: opacity var(--motion-standard) var(--motion-ease);
@@ -2080,8 +2216,8 @@ html:has(dialog[open]) > body > .overlay-scrollbar { opacity: 0; pointer-events:
   cursor: grab;
   will-change: transform;
   transition:
-    width 180ms var(--motion-ease),
-    background-color 180ms var(--motion-ease);
+    width var(--motion-quick) var(--motion-ease),
+    background-color var(--motion-quick) var(--motion-ease);
 }
 .overlay-scrollbar-thumb::before {
   content: '';
