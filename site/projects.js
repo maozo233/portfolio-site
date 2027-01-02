@@ -591,7 +591,7 @@ export const archiveProjects = [
     works: [
       {
         title: '东安市场 · Luxemporium 球鞋抽签', meta: '2022 · 潮流零售 · 限量抽签小程序界面提案',
-        description: '限量球鞋发售小程序提案。以黑白高对比字形与细线建立商品、尺码及抽签的信息层级，并以醒目的大字号状态页串联登记、中签核销与门店验证体验。',
+        description: '限量球鞋发售小程序提案。通过黑白字体排印与细线构建冷静克制的发售秩序，将选码登记、中签核销与门店验证收束在同一套高对比视觉语言内。',
         lead: { type: 'image', src: `${MEDIA_BASE}/images/ui-dongan-flow.jpg`, width: 1972, height: 1180, ratio: '5 / 3', caption: '限量发售页、尺码抽屉、# Signed Up 登记成功与 # Got Em 核销码' },
         extraMedia: {
           cols: 2, ratio: '4 / 3', caption: '限时支付确认订单与个人中心订单流，以及消息通知筛选与门店线下核销平台',
@@ -636,7 +636,7 @@ export const archiveProjects = [
     image: `${MEDIA_BASE}/images/archive-app.jpg?v=20261230a`,
     works: [
       {
-        title: 'AutoTaTa · 塔塔冒险队桌面工具', meta: '2026 · Windows · PySide6 · 产品规范 · 组件系统 · AI 辅助工程',
+        title: 'AutoTaTa · 塔塔冒险队桌面工具', meta: '2026 · 产品设计 · 界面与组件系统 · 交互规范',
         description: '以圆润克制的浅色卡片体系整合多项日常任务。寻宝模块通过 5×5 棋盘色阶直观呈现概率变化，并以醒目的暂停与异常提示明确自动执行与人工接管的界面边界。',
         lead: {
           type: 'image', src: `${MEDIA_BASE}/images/app-autotata-overview.jpg`, ratio: '16 / 10', width: 1920, height: 1200,
@@ -660,8 +660,8 @@ export const archiveProjects = [
         ]
       },
       {
-        title: 'holodori-AutoFish · 钓鱼助手原型', meta: '2026 · Windows · Qt Quick · 状态机交互 · 动效规范 · 原型',
-        description: '以蓝白卡片和细微动效区分待机、等待咬饵、控鱼和缺饵暂停四种状态。运行时淡化并锁定暂时无法调整的设置。',
+        title: 'holodori-AutoFish · 钓鱼助手原型', meta: '2026 · 状态机交互 · 微动效规范 · 桌面端原型',
+        description: '以蓝白卡片和细微动效区分待机、等待咬饵、控鱼和缺饵暂停四种状态。\n运行时淡化并锁定暂时无法调整的设置。',
         lead: {
           type: 'video', loop: true, src: `${MEDIA_BASE}/video/app-holo-flow.mp4?v=20261223h`, poster: `${MEDIA_BASE}/images/app-holo-flow-poster.jpg`, ratio: '16 / 10', width: 1440, height: 900,
           alt: 'holodori-AutoFish 主界面完整四态交互周期循环演示',
@@ -685,7 +685,7 @@ export const archiveProjects = [
     image: `${MEDIA_BASE}/images/archive-digital.jpg?v=20261230a`,
     works: [
       {
-        title: 'Chaos On Mars', meta: '2020 · SKP-S 秋冬 · Maya · Babylon.js · WebGL · GLSL',
+        title: 'Chaos On Mars', meta: '2020 · SKP-S 秋冬 · 三维空间视觉 · 移动端型录界面',
         description: '将 SKP-S 线下装置、陶身体剧场三维扫描与现代舞动捕结合为五幕动态雕塑，并以轻量杂志化浮层叠加于实时空间之上，兼顾沉浸感与单品信息浏览。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-chaos-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-chaos-poster.jpg`, duration: '01:09', caption: '五幕流行趋势雕塑空间、陶身体剧场动捕与移动端杂志化 Lookbook 演示' },
         extraMedia: {
@@ -697,7 +697,7 @@ export const archiveProjects = [
         }
       },
       {
-        title: 'Voices on Mars', meta: '2021 · SKP-S 春夏 · Babylon.js · Draco glTF · Howler.js',
+        title: 'Voices on Mars', meta: '2021 · SKP-S 春夏 · 交互影像视觉 · 角色换装界面',
         description: '以音乐节奏驱动六幕实时影像转场，将后台角色换装界面与交互 MV 视觉打通，让造型切换即时映射至三维舞台。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-voices-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-voices-poster.jpg`, duration: '02:43', caption: '声画同步实时交互 MV 与六幕空间转场演示' },
         extraMedia: {
@@ -709,7 +709,7 @@ export const archiveProjects = [
         }
       },
       {
-        title: '2022 SKP-S 秋上新 · 无界之界', meta: 'SKP-S 秋上新 · Blender · Babylon.js · MoveNet AR',
+        title: '2022 SKP-S 秋上新 · 无界之界', meta: 'SKP-S 秋上新 · 数字植物视觉 · 虚拟服装展示界面',
         description: '以克制的深色界面烘托有机数字植物雕塑与虚拟织物细节，顺畅衔接多角度三维检视与 AR 试穿体验。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2022-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2022-lead.jpg`, duration: '00:15', caption: '有机数字植物雕塑与虚拟服装动态主视觉' },
         extraMedia: {
@@ -721,7 +721,7 @@ export const archiveProjects = [
         }
       },
       {
-        title: '2023 SKP-S 秋冬上新 · 银裳梦之境', meta: 'SKP-S 秋冬上新 · Babylon.js · CLO 3D · WebGL',
+        title: '2023 SKP-S 秋冬上新 · 银裳梦之境', meta: 'SKP-S 秋冬上新 · 虚拟秀场空间 · 三维型录界面',
         description: '清水混凝土穹顶围合出银色秀场，通过低干扰的镜头切换控件与悬浮型录卡片，在极简建筑空间中平衡漫游体验与服装信息呈现。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-2023-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-2023-poster.jpg`, duration: '00:25', caption: '清水混凝土穹顶漫游、走秀模特、三维型录浮层与双舞者实机演示' },
         extraMedia: {
@@ -733,7 +733,7 @@ export const archiveProjects = [
         }
       },
       {
-        title: 'Nike AF1 Hotel', meta: '2022 · Air Force 1 四十周年 · Babylon.js · Draco · KTX2',
+        title: 'Nike AF1 Hotel', meta: '2022 · Air Force 1 四十周年 · 虚拟展厅视觉 · 空间导览界面',
         description: '以解构的 Air Force 1 鞋体作为前厅视觉锚点，借清晰的导览动线与空间标识串联九座风格各异的全球联名及创意主题展厅。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/digital-nike-reel.mp4`, poster: `${MEDIA_BASE}/images/digital-nike-poster.jpg`, duration: '01:50', caption: '解构球鞋前厅与九座全球联名及创意单元主题空间完整体验' },
         extraMedia: {
@@ -755,7 +755,7 @@ export const archiveProjects = [
     image: `${MEDIA_BASE}/images/archive-live.jpg?v=20261230a`,
     works: [
       {
-        title: '751 国际设计节开幕大秀', meta: '2021 · 751 设计之夜 · TouchDesigner · 3072×896 主屏',
+        title: '751 国际设计节开幕大秀', meta: '2021 · 751 设计之夜 · 舞台动态视觉 · TouchDesigner',
         description: '在户外工业空间的三联竖屏上，为六组设计师品牌分别设计高饱和度的生成影像，配合乐队演奏和现代舞表演。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-751-reel.mp4`, poster: `${MEDIA_BASE}/images/live-751-poster.jpg`, duration: '01:15', caption: '户外工业空间三联竖屏与设计之夜现场实拍' },
         extraMedia: [
@@ -775,7 +775,7 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '北服联合展演 · See You In Another Galaxy', meta: '2021 · 北京服装学院 · TouchDesigner · 2096×1048 主屏',
+        title: '北服联合展演 · See You In Another Galaxy', meta: '2021 · 北京服装学院 · 秀场实时视觉 · TouchDesigner',
         description: '六幕宽幅影像将现场机位画面与高对比光束矩阵结合，跟随乐队演出和模特走秀切换节奏。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-bift-reel.mp4`, poster: `${MEDIA_BASE}/images/live-bift-poster.jpg`, duration: '02:13', caption: '秀场灯光矩阵、实时大屏与乐队联合展演实拍' },
         extraMedia: [
@@ -795,7 +795,7 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '北服联合展演 · YDY', meta: '2021 · 北京服装学院 · TouchDesigner · 3072×854 主屏',
+        title: '北服联合展演 · YDY', meta: '2021 · 北京服装学院 · 秀场动态视觉 · TouchDesigner',
         description: '以超宽 LED 屏为各品牌建立共用画幅，分别设计动态背景。屏幕中的色彩与运动衬出纯白 T 台上的人物轮廓。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-ydy-reel.mp4`, poster: `${MEDIA_BASE}/images/live-ydy-poster.jpg`, duration: '01:15', caption: '超宽幅主屏视觉与纯白 T 台现场实拍' },
         extraMedia: [
@@ -815,7 +815,7 @@ export const archiveProjects = [
         ]
       },
       {
-        title: '濮院时装周 2024 ·《新生》开幕秀', meta: '濮院时尚古镇 · 虚实双相开幕秀 · TouchDesigner',
+        title: '濮院时装周 2024 ·《新生》开幕秀', meta: '濮院时尚古镇 · 开幕秀舞台视觉 · Unreal Engine 5 · TouchDesigner',
         description: '以古镇木构廊柱和夜间水域为背景，多块竖屏上的数字人影与实时生成图形交替出现。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan-poster.jpg`, duration: '01:55', caption: '古镇木构廊柱与夜间水域虚实双相开幕秀实拍' },
         extraMedia: {
@@ -827,7 +827,7 @@ export const archiveProjects = [
         }
       },
       {
-        title: '濮院时装周 2025 · 秀场视觉', meta: '濮院时尚古镇 · 爵士身体音乐剧场 · 户外环幕',
+        title: '濮院时装周 2025 · 秀场视觉', meta: '濮院时尚古镇 · 剧场与环幕视觉 · Unreal Engine 5 · TouchDesigner',
         description: '为爵士身体音乐剧场和户外环幕大秀分别设计超宽幅影像，根据现场灯光与不同观看角度调整画面层次。',
         lead: { type: 'video', src: `${MEDIA_BASE}/video/live-puyuan2025-reel.mp4`, poster: `${MEDIA_BASE}/images/live-puyuan2025-poster.jpg`, duration: '01:37', caption: 'Mr.Miss × 密扇 × 北京现代舞团爵士身体音乐剧场实拍' },
         extraMedia: {
